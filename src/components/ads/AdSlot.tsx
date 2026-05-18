@@ -29,15 +29,11 @@ export default function AdSlot({ format = "banner", className = "", slot }: AdSl
     } catch {}
   }, [slot]);
 
-  // Dev placeholder or no publisher ID
+  // No publisher ID or slot configured — render nothing.
+  // When AdSense is set up, set NEXT_PUBLIC_ADSENSE_PUBLISHER_ID and pass `slot`
+  // and ads will appear automatically wherever this component is used.
   if (!PUBLISHER_ID || !slot) {
-    return (
-      <div
-        className={`flex items-center justify-center bg-white/5 border border-dashed border-white/10 rounded-lg text-gray-600 text-xs ${DIMS[format]} ${className}`}
-      >
-        Ad Slot ({format})
-      </div>
-    );
+    return null;
   }
 
   // Real AdSense slot
