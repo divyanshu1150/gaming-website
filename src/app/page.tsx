@@ -83,13 +83,13 @@ export default function HomePage() {
         dangerouslySetInnerHTML={{ __html: JSON.stringify(siteLinksSearchBoxSchema) }}
       />
       <FAQPageSchema faqs={HOMEPAGE_FAQS} />
-    <div className="max-w-7xl mx-auto px-4 py-8 space-y-12">
+    <div className="max-w-7xl mx-auto px-3 sm:px-4 py-6 sm:py-8 space-y-8 sm:space-y-12">
       {/* Hero banner */}
       {heroGame && <HeroBanner game={heroGame} />}
 
       {/* Intro text — critical for SEO */}
-      <section className="bg-[#1a1a2e] rounded-2xl p-6 sm:p-8">
-        <h2 className="text-white text-2xl font-bold mb-3">
+      <section className="bg-[#1a1a2e] rounded-2xl p-4 sm:p-8">
+        <h2 className="text-white text-xl sm:text-2xl font-bold mb-3">
           Free Online Games — No Download, No Sign-Up
         </h2>
         <p className="text-gray-300 leading-relaxed mb-4">
@@ -178,6 +178,37 @@ export default function HomePage() {
 
       {/* Recently played — client component, only shows if localStorage has data */}
       <RecentlyPlayed allGames={allGames} />
+
+      {/* Featured collections — internal linking to programmatic SEO pages */}
+      <section>
+        <div className="flex items-center justify-between mb-5">
+          <h2 className="text-white font-bold text-xl">🗂️ Game Collections</h2>
+          <Link href="/collections" className="text-violet-400 hover:text-violet-300 text-sm">
+            All collections →
+          </Link>
+        </div>
+        <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 gap-3">
+          {[
+            { emoji: "♟️", title: "Best Chess Games", href: "/collections/best-chess-games" },
+            { emoji: "📝", title: "Best Word Games", href: "/collections/best-word-games" },
+            { emoji: "🃏", title: "Best Card Games", href: "/collections/best-card-games" },
+            { emoji: "🀄", title: "Best Mahjong Games", href: "/collections/best-mahjong-games" },
+            { emoji: "🧠", title: "Best Strategy Games", href: "/collections/best-strategy-games" },
+            { emoji: "💼", title: "Games at Work", href: "/collections/games-to-play-at-work" },
+            { emoji: "🧘", title: "Relaxing Games", href: "/collections/relaxing-games" },
+            { emoji: "💎", title: "Best Match 3 Games", href: "/collections/best-match-3-games" },
+          ].map(({ emoji, title, href }) => (
+            <Link
+              key={href}
+              href={href}
+              className="flex items-center gap-2 p-3 bg-[#1a1a2e] hover:bg-[#22223b] rounded-xl border border-white/10 hover:border-violet-500/30 transition-all"
+            >
+              <span className="text-2xl shrink-0" aria-hidden="true">{emoji}</span>
+              <span className="text-white text-sm font-medium truncate">{title}</span>
+            </Link>
+          ))}
+        </div>
+      </section>
 
       {/* Why FreePlayArena */}
       <section>

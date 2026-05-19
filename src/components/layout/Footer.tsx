@@ -153,6 +153,11 @@ export default function Footer() {
                   Games Like Wordle
                 </Link>
               </li>
+              <li>
+                <Link href="/collections" className="text-violet-400 hover:text-violet-300 text-sm transition-colors">
+                  🗂️ All Collections
+                </Link>
+              </li>
             </ul>
           </div>
         </div>

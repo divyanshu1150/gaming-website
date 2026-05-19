@@ -1,6 +1,7 @@
 import { MetadataRoute } from "next";
 import { getAllGameSlugs, getAllCategorySlugs, getAllTags, getGamesByTag, getAllGames } from "@/lib/games";
 import { getAllPosts } from "@/lib/blog";
+import { getAllCollectionSlugs } from "@/data/collections";
 
 const BASE_URL = process.env.NEXT_PUBLIC_BASE_URL ?? "https://freeplayarena.com";
 
@@ -40,6 +41,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: `${BASE_URL}/classic-games`,                 priority: 0.8, changeFrequency: "weekly" as const },
     { url: `${BASE_URL}/clicker-games`,                 priority: 0.8, changeFrequency: "weekly" as const },
     { url: `${BASE_URL}/brain-games`,                   priority: 0.8, changeFrequency: "weekly" as const },
+    { url: `${BASE_URL}/embed-games`,                   priority: 0.75, changeFrequency: "monthly" as const },
     { url: `${BASE_URL}/about`,                         priority: 0.6, changeFrequency: "monthly" as const },
     { url: `${BASE_URL}/contact`,                       priority: 0.5, changeFrequency: "monthly" as const },
     { url: `${BASE_URL}/privacy-policy`,                priority: 0.4, changeFrequency: "yearly" as const },
@@ -93,6 +95,14 @@ export default function sitemap(): MetadataRoute.Sitemap {
       lastModified: BUILD_DATE,
       changeFrequency: "weekly" as const,
       priority: 0.6,
+    })),
+    // Collections — programmatically-generated landing pages
+    { url: `${BASE_URL}/collections`, lastModified: BUILD_DATE, changeFrequency: "weekly" as const, priority: 0.85 },
+    ...getAllCollectionSlugs().map((slug) => ({
+      url: `${BASE_URL}/collections/${slug}`,
+      lastModified: BUILD_DATE,
+      changeFrequency: "weekly" as const,
+      priority: 0.8,
     })),
   ];
 }

@@ -45,13 +45,13 @@ export default function GameCard({ game, priority = false }: GameCardProps) {
       </div>
 
       {/* Info */}
-      <div className="p-3">
-        <h3 className="text-white font-semibold text-sm truncate group-hover:text-violet-300 transition-colors">
+      <div className="p-2.5 sm:p-3">
+        <h3 className="text-white font-semibold text-xs sm:text-sm truncate group-hover:text-violet-300 transition-colors">
           {game.title}
         </h3>
-        <div className="flex items-center justify-between mt-1">
-          <span className="text-gray-400 text-xs capitalize">{game.category}</span>
-          <span className="text-gray-500 text-xs">{formatPlays(game.plays)} plays</span>
+        <div className="flex items-center justify-between mt-1 gap-2">
+          <span className="text-gray-400 text-[10px] sm:text-xs capitalize truncate">{game.category}</span>
+          <span className="text-gray-400 text-[10px] sm:text-xs shrink-0">{formatPlays(game.plays)}</span>
         </div>
       </div>
     </Link>

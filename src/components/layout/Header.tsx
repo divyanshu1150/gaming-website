@@ -53,6 +53,12 @@ export default function Header() {
             ✓ Ad Free
           </Link>
           <Link
+            href="/collections"
+            className="px-3 py-1.5 text-sm text-gray-300 hover:text-white hover:bg-white/10 rounded-md transition-colors"
+          >
+            🗂️ Collections
+          </Link>
+          <Link
             href="/blog"
             className="px-3 py-1.5 text-sm text-gray-300 hover:text-white hover:bg-white/10 rounded-md transition-colors"
           >
@@ -111,6 +117,34 @@ export default function Header() {
               {cat.icon} {cat.name}
             </Link>
           ))}
+          <Link
+            href="/collections"
+            onClick={() => setMenuOpen(false)}
+            className="px-3 py-1.5 text-sm text-gray-300 hover:text-white bg-white/10 rounded-md"
+          >
+            🗂️ Collections
+          </Link>
+          <Link
+            href="/unblocked-games"
+            onClick={() => setMenuOpen(false)}
+            className="px-3 py-1.5 text-sm text-green-400 hover:text-white bg-white/10 rounded-md"
+          >
+            🔓 Unblocked
+          </Link>
+          <Link
+            href="/ad-free-games"
+            onClick={() => setMenuOpen(false)}
+            className="px-3 py-1.5 text-sm text-emerald-400 hover:text-white bg-white/10 rounded-md"
+          >
+            ✓ Ad Free
+          </Link>
+          <Link
+            href="/game-of-the-day"
+            onClick={() => setMenuOpen(false)}
+            className="px-3 py-1.5 text-sm text-yellow-400 hover:text-white bg-white/10 rounded-md"
+          >
+            ⭐ Game of Day
+          </Link>
           <Link
             href="/blog"
             onClick={() => setMenuOpen(false)}
