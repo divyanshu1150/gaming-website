@@ -90,7 +90,21 @@
       "WebFetch(domain:bsord.io)",
       "WebFetch(domain:studentportalgames.github.io)",
       "Bash(node -e \"const {CATEGORIES} = require\\('./src/lib/categories.ts'\\); console.log\\(CATEGORIES\\)\")",
-      "Bash(node add-external-games.mjs)"
+      "Bash(node add-external-games.mjs)",
+      "Bash(python3 -c \"import json,sys; posts=json.load\\(sys.stdin\\); [print\\(p['slug']\\) for p in posts]\")",
+      "Bash(node -e \"const p=require\\('./src/data/posts.json'\\); p.forEach\\(x=>console.log\\(x.slug\\)\\)\")",
+      "Bash(node -e \"const p=require\\('./src/data/posts.json'\\); const posts=p.posts||p; posts.forEach\\(x=>console.log\\(x.slug\\)\\)\")",
+      "Bash(node -e \"const g=require\\('./src/data/games.json'\\); const games=g.games||g; console.log\\('total:',games.length\\); const cats={}; games.forEach\\(x=>{cats[x.category]=\\(cats[x.category]||0\\)+1}\\); console.log\\(JSON.stringify\\(cats,null,2\\)\\)\")",
+      "Bash(node -e \"const p=require\\('./src/data/posts.json'\\); console.log\\(JSON.stringify\\(p.posts?p.posts[0]:p[0], null, 2\\)\\)\")",
+      "Bash(node -e \"const d=require\\('./src/data/posts.json'\\); console.log\\(Object.keys\\(d\\)\\); console.log\\(Array.isArray\\(d\\)\\)\")",
+      "Bash(node -e \"const d=require\\('./src/data/posts.json'\\); console.log\\(d.posts.length\\)\")",
+      "Bash(node add-posts.mjs)",
+      "Bash(node add-landing-schemas.mjs)",
+      "Bash(npx tsc *)",
+      "Bash(git commit -m ' *)",
+      "Bash(mkdir -p \"E:\\\\gaming-website\\\\src\\\\app\\\\collections\\\\[topic]\")",
+      "Bash(node add-more-games.mjs)",
+      "Bash(node remove-broken-games.mjs)"
     ]
   }
 }
