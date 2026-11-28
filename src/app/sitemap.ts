@@ -1,6 +1,7 @@
 import { MetadataRoute } from "next";
 import { getAllGameSlugs, getAllCategorySlugs, getAllTags, getGamesByTag, getAllGames } from "@/lib/games";
 import { getAllPosts } from "@/lib/blog";
+import { getGameGuide } from "@/data/game-guides";
 import { COLLECTION_TOPICS, getGamesForCollection, MIN_INDEXABLE_GAMES } from "@/data/collections";
 
 const BASE_URL = process.env.NEXT_PUBLIC_BASE_URL ?? "https://freeplayarena.com";
@@ -55,18 +56,21 @@ export default function sitemap(): MetadataRoute.Sitemap {
       changeFrequency,
       priority,
     })),
-    // Games — use releaseYear as a stable date so the sitemap doesn't shift
-    // every build (Google ignores "everything modified now" signals).
+    // Games with a written guide get top priority; plain feed games, whose
+    // descriptions are duplicated across many portals, get a lower one.
     ...gameSlugs.map(({ slug }) => {
       const game = gameMap.get(slug);
-      const lastMod = game?.releaseYear
-        ? new Date(game.releaseYear, 0, 1)
-        : BUILD_DATE;
+      const guide = getGameGuide(slug);
+      const lastMod = guide
+        ? new Date(guide.updatedAt)
+        : game?.releaseYear
+          ? new Date(game.releaseYear, 0, 1)
+          : BUILD_DATE;
       return {
         url: `${BASE_URL}/games/${slug}`,
         lastModified: lastMod,
         changeFrequency: "weekly" as const,
-        priority: 0.8,
+        priority: guide ? 0.9 : game?.embedType === "gamemonetize" ? 0.5 : 0.7,
       };
     }),
     // Blog posts — only manually-written editorials and curated guides

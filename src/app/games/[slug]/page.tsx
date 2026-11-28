@@ -8,6 +8,7 @@ import AdSlot from "@/components/ads/AdSlot";
 import GameSchema from "@/components/game/GameSchema";
 import ShareButton from "@/components/game/ShareButton";
 import PlayCount from "@/components/game/PlayCount";
+import { getGameGuide } from "@/data/game-guides";
 
 const BASE_URL = process.env.NEXT_PUBLIC_BASE_URL ?? "https://freeplayarena.com";
 
@@ -32,7 +33,9 @@ export async function generateMetadata({ params }: GamePageProps): Promise<Metad
     game.shortDescription.length > 80
       ? `${game.shortDescription.slice(0, 80).trim()}…`
       : game.shortDescription;
-  const metaDesc = `Play ${game.title} free online — no download, no sign-up. ${shortDesc}`;
+  const metaDesc =
+    getGameGuide(slug)?.summary ??
+    `Play ${game.title} free online — no download, no sign-up. ${shortDesc}`;
 
   return {
     // Use absolute title to skip the global template — keeps total length under 60 chars
@@ -77,6 +80,7 @@ export default async function GamePage({ params }: GamePageProps) {
 
   // Pick a few random other games for "More games you might like" if not enough related
   const allGames = getAllGames();
+  const guide = getGameGuide(slug);
   const moreGames = allGames
     .filter((g) => g.slug !== slug && !game.relatedSlugs.includes(g.slug) && g.category === game.category)
     .slice(0, 6);
@@ -176,6 +180,24 @@ export default async function GamePage({ params }: GamePageProps) {
                 {game.description}
               </p>
 
+              {guide && (
+                <div className="space-y-4 border-t border-white/10 pt-5">
+                  <h2 className="text-white font-semibold text-lg">{game.title} Guide</h2>
+                  {guide.overview.map((p) => (
+                    <p key={p.slice(0, 40)} className="text-gray-300 text-sm leading-relaxed">{p}</p>
+                  ))}
+                  <h3 className="text-white font-semibold text-sm">How to Play, Step by Step</h3>
+                  <ol className="list-decimal list-inside space-y-1.5 text-gray-300 text-sm">
+                    {guide.howToPlay.map((step) => (
+                      <li key={step}>{step}</li>
+                    ))}
+                  </ol>
+                  <p className="text-gray-400 text-xs">
+                    Guide by the FreePlayArena team · Updated {guide.updatedAt}
+                  </p>
+                </div>
+              )}
+
               {/* Game details table */}
               <div className="border border-white/10 rounded-lg overflow-hidden">
                 <table className="w-full text-sm">
@@ -199,7 +221,19 @@ export default async function GamePage({ params }: GamePageProps) {
 
               {/* Tips section */}
               <div>
-                <h3 className="text-white font-semibold mb-2 text-sm">Tips &amp; Tricks</h3>
+                <h3 className="text-white font-semibold mb-2 text-sm">
+                  {guide ? `${game.title} Tips & Strategy` : "Tips & Tricks"}
+                </h3>
+                {guide ? (
+                  <ul className="space-y-2 text-gray-300 text-sm">
+                    {guide.tips.map((tip) => (
+                      <li key={tip} className="flex gap-2">
+                        <span className="text-violet-400 flex-shrink-0">•</span>
+                        <span>{tip}</span>
+                      </li>
+                    ))}
+                  </ul>
+                ) : (
                 <ul className="space-y-2 text-gray-400 text-sm">
                   <li className="flex gap-2">
                     <span className="text-violet-400 flex-shrink-0">•</span>
@@ -226,6 +260,7 @@ export default async function GamePage({ params }: GamePageProps) {
                     </span>
                   </li>
                 </ul>
+                )}
               </div>
             </div>
 
