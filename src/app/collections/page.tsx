@@ -9,7 +9,7 @@ const BASE_URL = process.env.NEXT_PUBLIC_BASE_URL ?? "https://freeplayarena.com"
 export const metadata: Metadata = {
   title: "Game Collections — Curated Free Online Game Lists",
   description:
-    "Explore curated game collections — Best Chess Games, Games for Kids, Stress Relief Games, and 40+ more themed lists of free browser games.",
+    "Explore 60+ curated game collections — Car Games, Games Like Slope, Best Chess Games, Stress Relief Games, and more themed lists of free browser games.",
   alternates: { canonical: `${BASE_URL}/collections` },
   openGraph: {
     title: "Game Collections — FreePlayArena",
@@ -25,37 +25,26 @@ export default function CollectionsIndex() {
 
   // Group collections by category for browsability
   const groups: Record<string, typeof COLLECTION_TOPICS> = {
-    "By Audience": [],
     "By Genre": [],
+    "Games Like…": [],
+    "By Audience": [],
     "By Situation": [],
     "Top Picks": [],
   };
 
   for (const t of COLLECTION_TOPICS) {
-    if (t.slug.startsWith("games-for-") && !t.slug.includes("kids")) {
-      groups["By Audience"].push(t);
-    } else if (
-      t.slug.startsWith("best-") ||
-      t.slug.includes("snake") ||
-      t.slug.includes("tetris") ||
-      t.slug.includes("merge") ||
-      t.slug.includes("sort") ||
-      t.slug.includes("tile") ||
-      t.slug.includes("match")
-    ) {
-      groups["By Genre"].push(t);
-    } else if (
-      t.slug.includes("work") ||
-      t.slug.includes("relax") ||
-      t.slug.includes("stress") ||
-      t.slug.includes("quick") ||
-      t.slug.includes("bored")
-    ) {
-      groups["By Situation"].push(t);
-    } else {
-      groups["Top Picks"].push(t);
-    }
+    const group =
+      t.group ??
+      (t.slug.startsWith("games-for-")
+        ? "By Audience"
+        : t.slug.startsWith("best-")
+          ? "By Genre"
+          : /work|relax|stress|quick|bored/.test(t.slug)
+            ? "By Situation"
+            : "Top Picks");
+    groups[group].push(t);
   }
+
 
   return (
     <div className="max-w-7xl mx-auto px-4 py-8 space-y-10">

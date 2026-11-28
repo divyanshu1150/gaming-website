@@ -1,7 +1,7 @@
 import { MetadataRoute } from "next";
 import { getAllGameSlugs, getAllCategorySlugs, getAllTags, getGamesByTag, getAllGames } from "@/lib/games";
 import { getAllPosts } from "@/lib/blog";
-import { getAllCollectionSlugs } from "@/data/collections";
+import { COLLECTION_TOPICS, getGamesForCollection, MIN_INDEXABLE_GAMES } from "@/data/collections";
 
 const BASE_URL = process.env.NEXT_PUBLIC_BASE_URL ?? "https://freeplayarena.com";
 
@@ -98,7 +98,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     })),
     // Collections — programmatically-generated landing pages
     { url: `${BASE_URL}/collections`, lastModified: BUILD_DATE, changeFrequency: "weekly" as const, priority: 0.85 },
-    ...getAllCollectionSlugs().map((slug) => ({
+    ...COLLECTION_TOPICS.filter((t) => getGamesForCollection(t, allGames).length >= MIN_INDEXABLE_GAMES).map(({ slug }) => ({
       url: `${BASE_URL}/collections/${slug}`,
       lastModified: BUILD_DATE,
       changeFrequency: "weekly" as const,

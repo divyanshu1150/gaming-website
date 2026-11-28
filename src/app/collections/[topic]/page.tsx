@@ -7,6 +7,7 @@ import {
   getCollectionBySlug,
   getAllCollectionSlugs,
   getGamesForCollection,
+  MIN_INDEXABLE_GAMES,
 } from "@/data/collections";
 import GameGrid from "@/components/game/GameGrid";
 import Breadcrumbs from "@/components/seo/Breadcrumbs";
@@ -29,7 +30,10 @@ export async function generateMetadata({
   const collection = getCollectionBySlug(topic);
   if (!collection) return {};
 
+  const gameCount = getGamesForCollection(collection, getAllGames()).length;
+
   return {
+    robots: gameCount < MIN_INDEXABLE_GAMES ? { index: false, follow: true } : undefined,
     title: { absolute: `${collection.metaTitle} | FreePlayArena` },
     description: collection.metaDescription,
     alternates: { canonical: `${BASE_URL}/collections/${collection.slug}` },

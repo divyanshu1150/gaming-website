@@ -192,9 +192,9 @@ export default function HomePage() {
             { emoji: "♟️", title: "Best Chess Games", href: "/collections/best-chess-games" },
             { emoji: "📝", title: "Best Word Games", href: "/collections/best-word-games" },
             { emoji: "🃏", title: "Best Card Games", href: "/collections/best-card-games" },
-            { emoji: "🀄", title: "Best Mahjong Games", href: "/collections/best-mahjong-games" },
+            { emoji: "🚗", title: "Car Games", href: "/collections/car-games" },
             { emoji: "🧠", title: "Best Strategy Games", href: "/collections/best-strategy-games" },
-            { emoji: "💼", title: "Games at Work", href: "/collections/games-to-play-at-work" },
+            { emoji: "🟢", title: "Games Like Slope", href: "/collections/games-like-slope" },
             { emoji: "🧘", title: "Relaxing Games", href: "/collections/relaxing-games" },
             { emoji: "💎", title: "Best Match 3 Games", href: "/collections/best-match-3-games" },
           ].map(({ emoji, title, href }) => (
