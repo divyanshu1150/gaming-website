@@ -11,7 +11,7 @@ console.log(`Found ${urls.length} URLs in sitemap`);
 // IndexNow accepts up to 10,000 URLs per request.
 for (let i = 0; i < urls.length; i += 10000) {
   const batch = urls.slice(i, i + 10000);
-  const res = await fetch("https://api.indexnow.org/indexnow", {
+  const res = await fetch("https://www.bing.com/indexnow", {
     method: "POST",
     headers: { "Content-Type": "application/json; charset=utf-8" },
     body: JSON.stringify({
