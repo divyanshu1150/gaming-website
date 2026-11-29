@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { getAllGames } from "@/lib/games";
+import { getAllGames, toListGame } from "@/lib/games";
 import { CATEGORIES } from "@/lib/categories";
 import { FAQPageSchema } from "@/components/seo/JsonLd";
 import GamesClientPage from "./GamesClientPage";
@@ -92,7 +92,7 @@ export default async function GamesPage({ searchParams }: GamesPageProps) {
         </p>
       </div>
 
-      <GamesClientPage games={games} initialQuery={params.q ?? ""} />
+      <GamesClientPage games={games.map(toListGame)} initialQuery={params.q ?? ""} />
 
       <section className="bg-[#1a1a2e] rounded-2xl p-5 sm:p-8 space-y-6">
         <div>

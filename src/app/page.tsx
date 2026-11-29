@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { getFeaturedGames, getPopularGames, getAllGames, getNewGames } from "@/lib/games";
+import { getFeaturedGames, getPopularGames, getAllGames, getNewGames, toThumbGame } from "@/lib/games";
 import { CATEGORIES } from "@/lib/categories";
 import GameGrid from "@/components/game/GameGrid";
 import AdSlot from "@/components/ads/AdSlot";
@@ -177,7 +177,7 @@ export default function HomePage() {
       </section>
 
       {/* Recently played — client component, only shows if localStorage has data */}
-      <RecentlyPlayed allGames={allGames} />
+      <RecentlyPlayed allGames={allGames.map(toThumbGame)} />
 
       {/* Featured collections — internal linking to programmatic SEO pages */}
       <section>

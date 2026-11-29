@@ -2,22 +2,22 @@
 
 import { useEffect, useState } from "react";
 import Link from "next/link";
-import { Game } from "@/types/game";
+import type { ThumbGame } from "@/lib/games";
 import GameThumbnail from "@/components/game/GameThumbnail";
 
 interface RecentlyPlayedProps {
-  allGames: Game[];
+  allGames: ThumbGame[];
 }
 
 export default function RecentlyPlayed({ allGames }: RecentlyPlayedProps) {
-  const [games, setGames] = useState<Game[]>([]);
+  const [games, setGames] = useState<ThumbGame[]>([]);
 
   useEffect(() => {
     try {
       const slugs: string[] = JSON.parse(localStorage.getItem("recently_played") ?? "[]");
       const found = slugs
         .map((slug) => allGames.find((g) => g.slug === slug))
-        .filter(Boolean) as Game[];
+        .filter(Boolean) as ThumbGame[];
       setGames(found);
     } catch {
       // localStorage unavailable

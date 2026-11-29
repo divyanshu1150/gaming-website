@@ -1,14 +1,12 @@
-import { Game } from "@/types/game";
+import type { ListGame } from "@/lib/games";
 
-export function searchGames(games: Game[], query: string): Game[] {
-  if (!query.trim()) return games;
-  const q = query.toLowerCase();
+export function searchGames<T extends ListGame>(games: T[], query: string): T[] {
+  const q = query.trim().toLowerCase();
+  if (!q) return games;
   return games.filter(
     (g) =>
       g.title.toLowerCase().includes(q) ||
-      g.shortDescription.toLowerCase().includes(q) ||
       g.category.toLowerCase().includes(q) ||
-      g.developer.toLowerCase().includes(q) ||
       g.tags.some((tag) => tag.toLowerCase().includes(q))
   );
 }

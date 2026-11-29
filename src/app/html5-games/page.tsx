@@ -15,7 +15,7 @@ export const metadata: Metadata = {
     "html5 games free online",
     "html5 browser games",
     "play html5 games",
-    "best html5 games 2025",
+    "best html5 games 2026",
     "html5 games no flash",
     "free html5 games",
     "html5 games online",

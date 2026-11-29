@@ -1,8 +1,8 @@
-import { Game } from "@/types/game";
+import type { ListGame } from "@/lib/games";
 import GameCard from "./GameCard";
 
 interface GameGridProps {
-  games: Game[];
+  games: ListGame[];
   emptyMessage?: string;
   priorityCount?: number;
 }

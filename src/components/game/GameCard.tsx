@@ -1,9 +1,9 @@
 import Link from "next/link";
-import { Game } from "@/types/game";
+import type { ListGame } from "@/lib/games";
 import GameThumbnail from "./GameThumbnail";
 
 interface GameCardProps {
-  game: Game;
+  game: ListGame;
   priority?: boolean;
 }
 

@@ -549,6 +549,375 @@ export const GAME_GUIDES: Record<string, GameGuide> = {
     ],
     updatedAt: "2026-11-29",
   },
+  "simon-says": {
+    summary:
+      "Play Simon Says free online — repeat the growing sequence of coloured lights and tones. How the game works and memory tricks to go further.",
+    overview: [
+      "Simon Says is the electronic memory game from 1978, rebuilt for the browser with real button tones. The game lights up a sequence of coloured buttons; you repeat it. Each round adds one more step, and a single wrong press ends the game.",
+      "Most people stall somewhere between 8 and 12 steps. Getting past that is less about raw memory and more about how you store the sequence.",
+    ],
+    howToPlay: [
+      "Watch the buttons light up in order.",
+      "Click the buttons in the same order.",
+      "Each round adds one step to the end of the sequence.",
+      "One mistake ends the game — try to beat your high score.",
+    ],
+    tips: [
+      "Say the colours out loud or in your head ('red, red, blue…') — words are easier to hold than flashes.",
+      "Group the sequence into chunks of three or four, like a phone number.",
+      "Only the last step is new each round, so focus on adding it to the chunks you already have.",
+      "Listen to the tones as well as watching the colours; sound is a second memory cue.",
+    ],
+    updatedAt: "2026-11-29",
+  },
+  "simon-game-web": {
+    summary:
+      "Play the Simon memory game free in your browser — watch the coloured flashes, repeat the pattern, and see how long a sequence you can remember.",
+    overview: [
+      "This Simon game flashes a sequence of coloured lights, each with its own tone, and asks you to repeat it. Every level adds one step. It is a simple, quick test of short-term memory and concentration that works well as a two-minute break.",
+    ],
+    howToPlay: [
+      "Press any key to start.",
+      "Watch the sequence of coloured flashes.",
+      "Click the buttons in the same order.",
+      "Each level adds one step; one mistake ends the game.",
+    ],
+    tips: [
+      "Turn the sound on — linking each colour to its tone makes sequences much easier to recall.",
+      "Repeat the full sequence silently while it plays, rather than waiting until it finishes.",
+      "If you lose focus, take a breath before clicking; speed doesn't earn extra points.",
+    ],
+    updatedAt: "2026-11-29",
+  },
+  tetris: {
+    summary:
+      "Play Tetris free online — all seven tetrominoes, hard drop, ghost piece, and rising speed. Controls on desktop and mobile, plus survival tips.",
+    overview: [
+      "This Tetris has the features modern players expect: a ghost piece that shows where your block will land, a hard drop for instant placement, and speed that increases every level. It also supports swipe and tap controls on phones.",
+      "The ghost piece is the biggest help for new players — it removes the guesswork about where a piece will end up, so you can focus on building a clean stack.",
+    ],
+    howToPlay: [
+      "Use the arrow keys to move and rotate pieces.",
+      "Press Space to hard-drop a piece instantly.",
+      "On mobile, swipe to move and tap to rotate.",
+      "Complete horizontal lines to clear them and score.",
+    ],
+    tips: [
+      "Use the ghost piece to line up placements, then hard-drop to save time.",
+      "Keep one column empty for a long I-piece and clear four lines at once.",
+      "Place S and Z pieces flat whenever possible; standing them up creates holes.",
+      "As the speed rises, stop rotating pieces more than needed — decide early.",
+    ],
+    updatedAt: "2026-11-29",
+  },
+  "blockrain-tetris": {
+    summary:
+      "Play Blockrain free — a smooth Tetris-style block puzzle with an autoplay mode where you can watch the AI play. Controls and tips.",
+    overview: [
+      "Blockrain is a polished, open-source falling-block game in the Tetris style. Besides normal play, it has an autoplay mode where a bot plays on its own — a surprisingly useful way to see how a good stack is built.",
+    ],
+    howToPlay: [
+      "Move blocks with the left and right arrow keys.",
+      "Rotate with the up arrow, and drop faster with the down arrow.",
+      "Clear full lines to score.",
+      "Turn on autoplay to watch the AI.",
+    ],
+    tips: [
+      "Watch autoplay for a minute and notice how flat it keeps the stack.",
+      "Avoid leaving single-square gaps that only one piece shape can fill.",
+      "Clear lines low in the stack first so the top stays out of danger.",
+    ],
+    updatedAt: "2026-11-29",
+  },
+  "sudoku-timer": {
+    summary:
+      "Play timed Sudoku free — 3, 5, or 10 minute challenges across four difficulty levels. Tips for solving faster under a countdown.",
+    overview: [
+      "This Sudoku adds a countdown: choose 3, 5, or 10 minutes, then try to finish before time runs out. There are four difficulty levels, a pause button, and an auto-solve option for when you want to check your work.",
+      "Timed play rewards a systematic scanning method. Players who jump around the grid looking for anything usually run out of time; players who scan one digit at a time finish.",
+    ],
+    howToPlay: [
+      "Pick a difficulty and a time limit.",
+      "Click a cell and type a number from 1 to 9.",
+      "Every row, column, and 3×3 box must contain each digit once.",
+      "Finish before the timer runs out. Pause if you need to.",
+    ],
+    tips: [
+      "Start with 10 minutes on Easy and work down; a 3-minute Hard puzzle takes practice.",
+      "Scan for one digit across the whole grid, fill every certain spot, then move to the next digit.",
+      "Fill a nearly complete row, column, or box immediately — it's the fastest win available.",
+      "Save auto-solve for checking a finished attempt; using it mid-puzzle doesn't build speed.",
+    ],
+    updatedAt: "2026-11-29",
+  },
+  "lights-out": {
+    summary:
+      "Play Lights Out free online — switch off every light, but each click also flips its neighbours. Rules, modes, and the trick for solving it.",
+    overview: [
+      "Lights Out is a grid of lights. Clicking one toggles it and its four neighbours (up, down, left, right). The goal is to switch every light off. This version includes Normal, Pixel Art, Random, and Sandbox modes, plus a move counter.",
+      "The puzzle looks chaotic, but it has a neat property: the order of your clicks doesn't matter, and clicking the same light twice cancels out. That makes it a logic puzzle rather than a guessing game.",
+    ],
+    howToPlay: [
+      "Click a light to toggle it and its adjacent neighbours.",
+      "Turn off every light on the board to win.",
+      "Use Normal mode for guaranteed-solvable puzzles.",
+      "Try to solve it in as few moves as possible.",
+    ],
+    tips: [
+      "Use 'chasing the lights': for each lit square in a row, click the square directly below it, working row by row down the board.",
+      "When only the bottom row is lit, the pattern tells you which top-row squares to click before chasing again.",
+      "Never click the same square twice in a solution — it just undoes itself.",
+      "Use Sandbox mode to experiment and learn how patterns interact.",
+    ],
+    updatedAt: "2026-11-29",
+  },
+  "sliding-tiles-puzzle": {
+    summary:
+      "Play the 15-Puzzle free online — slide numbered tiles into order using one empty space. A step-by-step method that solves any board.",
+    overview: [
+      "The 15-Puzzle is a 4×4 frame holding fifteen numbered tiles and one gap. Slide tiles into the gap until they read 1 to 15 in order. It became a worldwide craze in the 1880s and is still a great test of planning. This version adds challenge layouts like spirals and magic squares.",
+      "It looks hard, but there is a reliable method: solve it in layers instead of trying to place every tile at once.",
+    ],
+    howToPlay: [
+      "Click a tile next to the empty space to slide it.",
+      "Arrange the tiles from 1 to 15 in order.",
+      "Choose different challenge layouts from the menu.",
+    ],
+    tips: [
+      "Solve the top row (1–4) first, then the second row (5–8). Don't disturb them afterwards.",
+      "Place the last two tiles of a row together: line them up below their spots, then rotate them in.",
+      "With two rows done, solve the left columns (9 and 13, then 10 and 14) the same way.",
+      "Finish the last three tiles by cycling them around the remaining 2×2 square.",
+    ],
+    updatedAt: "2026-11-29",
+  },
+  "sokoban-omerkel": {
+    summary:
+      "Play Sokoban free online — push every box onto its target without getting stuck. The rules, undo, and tips for planning solutions.",
+    overview: [
+      "Sokoban (Japanese for 'warehouse keeper') is a box-pushing puzzle from 1982. You walk around a warehouse and push boxes onto marked storage spots. You can only push, never pull, and only one box at a time — so a box pushed into a corner is stuck forever.",
+      "This version includes many levels, a random level generator, and undo, so you can experiment freely.",
+    ],
+    howToPlay: [
+      "Move with the arrow keys or the on-screen controls.",
+      "Walk into a box to push it.",
+      "Get every box onto a marked storage spot to finish the level.",
+      "Use Undo if a box gets stuck.",
+    ],
+    tips: [
+      "Never push a box into a corner unless that corner is a target.",
+      "A box against a wall can only move along that wall — check there's a target on it first.",
+      "Work out which box goes to which target before you move anything.",
+      "Keep space to walk around boxes; many levels are lost by blocking your own path.",
+    ],
+    updatedAt: "2026-11-29",
+  },
+  "frogger-jmiguel": {
+    summary:
+      "Play Frogger free online — cross busy roads, hop across logs, and reach the safe zones. Controls and timing tips for the arcade classic.",
+    overview: [
+      "Frogger is the 1981 arcade game about getting a frog home. The bottom half of the screen is a road full of cars, trucks, and buses; the top half is a river you cross by hopping on floating logs and lily pads. Touch a vehicle or fall in the water and you lose a life.",
+    ],
+    howToPlay: [
+      "Move the frog with the arrow keys.",
+      "Cross the traffic lanes without getting hit.",
+      "Hop across the river on logs and lily pads.",
+      "Reach each safe zone at the top to complete the level.",
+    ],
+    tips: [
+      "Wait on the safe middle strip to time the river crossing.",
+      "Watch two lanes ahead, not just the one in front of you.",
+      "On logs, keep an eye on the screen edge — riding a log off-screen costs a life.",
+      "Moving sideways is often safer than moving forward into a gap that's closing.",
+    ],
+    updatedAt: "2026-11-29",
+  },
+  "pac-man-harto": {
+    summary:
+      "Play Pac-Man free online with accurate ghost AI — Blinky, Pinky, Inky, and Clyde. How each ghost hunts you and how to use that to survive.",
+    overview: [
+      "This Pac-Man clone reproduces the original ghost behaviour, and that is the key to playing well. Each ghost chases differently: Blinky heads straight for you, Pinky aims a few tiles ahead of you, Inky's target depends on Blinky's position, and Clyde chases until he gets close, then wanders off.",
+      "Once you know these patterns, you can predict where ghosts will turn instead of just running away.",
+    ],
+    howToPlay: [
+      "Move Pac-Man with the arrow keys.",
+      "Eat every dot in the maze to advance.",
+      "Eat a power pellet to make the ghosts vulnerable.",
+      "Press N for a new game and P to pause.",
+    ],
+    tips: [
+      "Pinky aims ahead of you — turning suddenly toward her can make her overshoot.",
+      "Clyde backs off when he's close, so he's the least dangerous ghost up close.",
+      "Wait near a power pellet until several ghosts approach, then eat them in a chain.",
+      "Clear the dots in one area at a time rather than leaving scattered stragglers.",
+    ],
+    updatedAt: "2026-11-29",
+  },
+  breakout: {
+    summary:
+      "Play Breakout free online — bounce the ball, smash every brick, and collect power-ups. Paddle control tips for clearing levels faster.",
+    overview: [
+      "Breakout is the 1976 arcade classic: a paddle at the bottom, rows of bricks at the top, and a ball you keep in play. Break every brick to clear the level. Miss the ball and you lose a life. This version adds levels and power-ups.",
+    ],
+    howToPlay: [
+      "Move the paddle with the mouse or left/right arrow keys.",
+      "Bounce the ball into the bricks to break them.",
+      "Don't let the ball fall past your paddle.",
+      "Clear every brick to finish the level.",
+    ],
+    tips: [
+      "Where the ball hits the paddle sets its angle — use the edges to aim.",
+      "Break a hole through one side so the ball bounces behind the bricks and clears them from above.",
+      "Keep the paddle under the ball's landing point early instead of chasing it late.",
+    ],
+    updatedAt: "2026-11-29",
+  },
+  "flappy-block": {
+    summary:
+      "Play Flappy Block free — tap to stay airborne and fly through endless pipes. One-button controls and tips to beat your high score.",
+    overview: [
+      "Flappy Block is a one-button reflex game in the style of Flappy Bird. Gravity pulls your block down; every tap pushes it up. Fly through the gaps between pipes, and touching anything ends the run. It is simple to learn and very hard to master.",
+    ],
+    howToPlay: [
+      "Click, tap, or press Space or the up arrow to flap.",
+      "Fly through the gaps in the pipes.",
+      "Each pipe you pass scores a point.",
+    ],
+    tips: [
+      "Use short, steady taps — big bursts make you overshoot gaps.",
+      "Aim for the middle of each gap, not the top edge.",
+      "Keep a steady rhythm; most crashes come from panic-tapping.",
+    ],
+    updatedAt: "2026-11-29",
+  },
+  "whack-a-mole": {
+    summary:
+      "Play Whack-a-Mole free online — hit as many moles as you can in 60 seconds. How scoring works and tips for faster reactions.",
+    overview: [
+      "Whack-a-Mole is the arcade and fairground favourite: moles pop out of holes, and you hit them before they duck back down. You have 60 seconds to score as many hits as possible, and the game grades your result at the end.",
+    ],
+    howToPlay: [
+      "Click or tap a mole when it pops up.",
+      "Hit as many as you can before the 60 seconds are up.",
+      "Try to beat your best score and grade.",
+    ],
+    tips: [
+      "Keep your cursor near the centre of the board so every hole is a short move away.",
+      "Watch the whole board with relaxed eyes rather than staring at one hole.",
+      "Accuracy beats speed — missed clicks waste time.",
+    ],
+    updatedAt: "2026-11-29",
+  },
+  pong: {
+    summary:
+      "Play Pong free online against the computer — first to 7 points wins. Paddle controls and the angle trick that beats the AI.",
+    overview: [
+      "Pong, from 1972, is the game that started the video game industry. Two paddles, one ball: return the ball past your opponent to score. This version is a clean, distraction-free match against an AI, first to 7 points.",
+    ],
+    howToPlay: [
+      "Move your paddle with the mouse or the W and S keys.",
+      "Return the ball past the AI's paddle to score.",
+      "First to 7 points wins.",
+    ],
+    tips: [
+      "Hit the ball with the edge of your paddle for a steeper angle.",
+      "Steep shots that bounce off the wall are hardest for the AI to reach.",
+      "Drift back to the middle after every return.",
+    ],
+    updatedAt: "2026-11-29",
+  },
+  "tic-tac-toe": {
+    summary:
+      "Play Tic-Tac-Toe free against an unbeatable AI. Can you force a draw? The opening moves and defences that never lose.",
+    overview: [
+      "This Tic-Tac-Toe AI uses the minimax algorithm, which means it plays perfectly: it will never lose. Your real goal is to never lose either. Perfect play from both sides always ends in a draw, so every draw against this AI is a win for your technique.",
+    ],
+    howToPlay: [
+      "Click an empty square to place your X.",
+      "The AI places O.",
+      "Three in a row, column, or diagonal wins.",
+    ],
+    tips: [
+      "If the AI takes the centre, take a corner — never an edge.",
+      "If you start, opening in a corner gives the most chances for the AI to need precise answers.",
+      "Always block a two-in-a-row immediately.",
+      "Watch for forks: a move that creates two threats at once can't be blocked.",
+    ],
+    updatedAt: "2026-11-29",
+  },
+  platformer: {
+    summary:
+      "Play a free endless platformer online — run, jump between generated platforms, and collect coins. Controls and tips for longer runs.",
+    overview: [
+      "This endless platformer builds a new world of platforms as you run. Jump from ledge to ledge, collect coins, and avoid falling into the void as the pace picks up. It supports keyboard and touch controls.",
+    ],
+    howToPlay: [
+      "Move and jump with the arrow keys or WASD.",
+      "Collect the yellow coins.",
+      "Don't fall off the bottom of the screen.",
+    ],
+    tips: [
+      "Jump from the very edge of a platform to get the most distance.",
+      "Skip coins that would pull you into a risky jump — staying alive scores more.",
+      "Look ahead at the next two platforms, not just the next one.",
+    ],
+    updatedAt: "2026-11-29",
+  },
+  emberwind: {
+    summary:
+      "Play Emberwind free — a classic HTML5 platformer adventure. Fight enemies, collect loot, and clear levels. Controls and combat tips.",
+    overview: [
+      "Emberwind is one of the earliest showcase games for HTML5 canvas: a side-scrolling platformer where you fight through enemies, collect loot, and reach the end of each level. It is a good example of how capable browser games were even in the early days of HTML5.",
+    ],
+    howToPlay: [
+      "Move and jump with the arrow keys.",
+      "Press Z to attack.",
+      "Defeat enemies and reach the end of each level.",
+    ],
+    tips: [
+      "Let enemies come to you and attack as they enter range.",
+      "Explore side paths — loot is often tucked away from the main route.",
+      "Jump attacks help against enemies on lower ground.",
+    ],
+    updatedAt: "2026-11-29",
+  },
+  "color-match": {
+    summary:
+      "Play Color Match free — a 30-second Stroop effect brain game. Click the ink colour, not the word. Why it's hard and how to score higher.",
+    overview: [
+      "Color Match is built on the Stroop effect, a famous psychology finding: when the word 'RED' is printed in blue ink, naming the ink colour is slower and more error-prone than it should be, because your brain reads the word automatically. You have 30 seconds to click the right colour as many times as you can.",
+    ],
+    howToPlay: [
+      "Read the colour of the text, not the word itself.",
+      "Click the button matching that ink colour.",
+      "Score as many correct answers as possible in 30 seconds.",
+    ],
+    tips: [
+      "Blur your focus slightly so you see colour before you read letters.",
+      "Look at the first letter only — less text means less interference.",
+      "Accuracy first; wrong clicks cost more than a short pause.",
+    ],
+    updatedAt: "2026-11-29",
+  },
+  "evolution-of-trust": {
+    summary:
+      "Play The Evolution of Trust free — an interactive game about why people cooperate or cheat, based on game theory. What you'll learn and how to play.",
+    overview: [
+      "The Evolution of Trust is an interactive explainer built around the 'prisoner's dilemma' from game theory. You play repeated rounds of a simple trading game against characters with different strategies — always cooperate, always cheat, copy what you did last time, and more — then run tournaments to see which strategies survive.",
+      "It takes about 30 minutes and is often recommended in classrooms as a playful introduction to game theory.",
+    ],
+    howToPlay: [
+      "Click through the story and make a choice in each round: cooperate or cheat.",
+      "Watch how different personalities respond over repeated games.",
+      "Run the tournament and evolution simulations to see which strategies win.",
+    ],
+    tips: [
+      "Try the same choice against every character to see how they differ.",
+      "Pay attention to the Copycat strategy — it shows why reciprocity works so well.",
+      "Use the sandbox at the end to test your own ideas about what makes trust last.",
+    ],
+    updatedAt: "2026-11-29",
+  },
 };
 
 export function getGameGuide(slug: string): GameGuide | undefined {

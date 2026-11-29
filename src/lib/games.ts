@@ -7,6 +7,36 @@ export function getAllGames(): Game[] {
   return games;
 }
 
+/**
+ * Only the fields GameCard and client-side search use, for passing the whole
+ * library to client components. Full games added ~1.5 MB to the page.
+ */
+export type ListGame = Pick<
+  Game,
+  "id" | "slug" | "title" | "category" | "tags" | "thumbnail" | "embedType" | "featured" | "plays"
+> & { thumbnailAlt: string };
+
+export function toListGame(g: Game): ListGame {
+  return {
+    id: g.id,
+    slug: g.slug,
+    title: g.title,
+    category: g.category,
+    tags: g.tags.slice(0, 6),
+    thumbnail: g.thumbnail,
+    thumbnailAlt: g.thumbnailAlt,
+    embedType: g.embedType,
+    featured: g.featured,
+    plays: g.plays,
+  };
+}
+
+export type ThumbGame = Pick<Game, "slug" | "title" | "thumbnail" | "thumbnailAlt">;
+
+export function toThumbGame(g: Game): ThumbGame {
+  return { slug: g.slug, title: g.title, thumbnail: g.thumbnail, thumbnailAlt: g.thumbnailAlt };
+}
+
 export function getGameBySlug(slug: string): Game | undefined {
   return games.find((g) => g.slug === slug);
 }
