@@ -6,8 +6,6 @@ import AdSlot from "@/components/ads/AdSlot";
 import GameEmbed from "@/components/game/GameEmbed";
 import ShareButton from "@/components/game/ShareButton";
 
-// Revalidate once per day so the featured game rotates at midnight UTC
-export const revalidate = 86400;
 
 const BASE_URL = process.env.NEXT_PUBLIC_BASE_URL ?? "https://freeplayarena.com";
 

@@ -1,7 +1,6 @@
 // v3
 import type { Metadata, Viewport } from "next";
 import Script from "next/script";
-import { Analytics } from "@vercel/analytics/next";
 import "./globals.css";
 import Chrome from "@/components/layout/Chrome";
 
@@ -90,7 +89,6 @@ export default function RootLayout({
           Skip to main content
         </a>
         <Chrome>{children}</Chrome>
-        <Analytics />
       </body>
     </html>
   );

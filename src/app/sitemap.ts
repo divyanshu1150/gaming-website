@@ -4,6 +4,8 @@ import { getAllPosts } from "@/lib/blog";
 import { getGameGuide } from "@/data/game-guides";
 import { COLLECTION_TOPICS, getGamesForCollection, MIN_INDEXABLE_GAMES } from "@/data/collections";
 
+export const dynamic = "force-static";
+
 const BASE_URL = process.env.NEXT_PUBLIC_BASE_URL ?? "https://freeplayarena.com";
 
 // Use a stable build-time date so Google doesn't see "everything changed today"

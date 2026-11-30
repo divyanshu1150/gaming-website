@@ -5,10 +5,6 @@ import { CATEGORIES } from "@/lib/categories";
 import { FAQPageSchema } from "@/components/seo/JsonLd";
 import GamesClientPage from "./GamesClientPage";
 
-interface GamesPageProps {
-  searchParams: Promise<{ q?: string }>;
-}
-
 const BASE_URL = process.env.NEXT_PUBLIC_BASE_URL ?? "https://freeplayarena.com";
 
 export const metadata: Metadata = {
@@ -72,8 +68,7 @@ const FAQS = [
   },
 ];
 
-export default async function GamesPage({ searchParams }: GamesPageProps) {
-  const params = await searchParams;
+export default function GamesPage() {
   const games = getAllGames();
   const count = Math.floor(games.length / 50) * 50;
 
@@ -92,7 +87,7 @@ export default async function GamesPage({ searchParams }: GamesPageProps) {
         </p>
       </div>
 
-      <GamesClientPage games={games.map(toListGame)} initialQuery={params.q ?? ""} />
+      <GamesClientPage games={games.map(toListGame)} />
 
       <section className="bg-[#1a1a2e] rounded-2xl p-5 sm:p-8 space-y-6">
         <div>

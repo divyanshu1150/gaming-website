@@ -1,6 +1,7 @@
 "use client";
 
-import { useCallback, useMemo, useState } from "react";
+import { Suspense, useCallback, useEffect, useMemo, useState } from "react";
+import { useSearchParams } from "next/navigation";
 import type { ListGame } from "@/lib/games";
 import { searchGames } from "@/lib/search";
 import { CATEGORIES } from "@/lib/categories";
@@ -11,17 +12,31 @@ import AdSlot from "@/components/ads/AdSlot";
 
 interface GamesClientPageProps {
   games: ListGame[];
-  initialQuery?: string;
+}
+
+/** Reads ?q= on the client. Kept in its own Suspense boundary so the game grid
+ *  still renders into the static HTML at build time. */
+function QuerySync({ onChange }: { onChange: (q: string) => void }) {
+  const q = useSearchParams().get("q") ?? "";
+  useEffect(() => onChange(q), [q, onChange]);
+  return null;
 }
 
 const PAGE_SIZE = 60;
 
-export default function GamesClientPage({ games, initialQuery = "" }: GamesClientPageProps) {
-  const [query, setQuery] = useState(initialQuery);
+export default function GamesClientPage({ games }: GamesClientPageProps) {
+  const [urlQuery, setUrlQuery] = useState("");
+  const [query, setQuery] = useState("");
   const [activeCategory, setActiveCategory] = useState<string>("all");
   const [visible, setVisible] = useState(PAGE_SIZE);
 
   const handleSearch = useCallback((q: string) => {
+    setQuery(q);
+    setVisible(PAGE_SIZE);
+  }, []);
+
+  const handleUrlQuery = useCallback((q: string) => {
+    setUrlQuery(q);
     setQuery(q);
     setVisible(PAGE_SIZE);
   }, []);
@@ -44,9 +59,12 @@ export default function GamesClientPage({ games, initialQuery = "" }: GamesClien
 
   return (
     <div className="space-y-6">
+      <Suspense fallback={null}>
+        <QuerySync onChange={handleUrlQuery} />
+      </Suspense>
       {/* Search + filter bar */}
       <div className="flex flex-col sm:flex-row gap-4 items-start sm:items-center">
-        <SearchBar initialQuery={initialQuery} onSearch={handleSearch} />
+        <SearchBar key={urlQuery} initialQuery={urlQuery} onSearch={handleSearch} />
         <p className="text-gray-400 text-sm shrink-0">
           {filtered.length} game{filtered.length !== 1 ? "s" : ""}
         </p>

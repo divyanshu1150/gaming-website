@@ -1,23 +1,12 @@
 import type { NextConfig } from "next";
 
+// Fully static export for Cloudflare Pages: `next build` writes the site to out/.
+// No server runtime, so no image optimiser, middleware, or route handlers.
 const nextConfig: NextConfig = {
+  output: "export",
+  experimental: { prefetchInlining: true },
   images: {
-    dangerouslyAllowSVG: true,
-    contentDispositionType: "inline",
-    remotePatterns: [
-      { protocol: "https", hostname: "img.gamedistribution.com" },
-      { protocol: "https", hostname: "img.gamemonetize.com" },
-      { protocol: "https", hostname: "img.itch.zone" },
-      { protocol: "https", hostname: "*.cloudfront.net" },
-      { protocol: "https", hostname: "gabrielecirulli.github.io" },
-      { protocol: "http",  hostname: "gabrielecirulli.github.io" },
-      { protocol: "https", hostname: "hexgl.bkcore.com" },
-      { protocol: "http",  hostname: "hexgl.bkcore.com" },
-      { protocol: "https", hostname: "hellowordl.net" },
-      { protocol: "https", hostname: "ncase.me" },
-      { protocol: "http",  hostname: "ncase.me" },
-      { protocol: "https", hostname: "operasoftware.github.io" },
-    ],
+    unoptimized: true,
   },
 };
 
