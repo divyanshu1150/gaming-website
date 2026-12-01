@@ -5,8 +5,8 @@ import "./globals.css";
 import Chrome from "@/components/layout/Chrome";
 
 const BASE_URL = process.env.NEXT_PUBLIC_BASE_URL ?? "https://freeplayarena.com";
-const ADSENSE_ID = process.env.NEXT_PUBLIC_ADSENSE_PUBLISHER_ID ?? "";
-const GA_ID = process.env.NEXT_PUBLIC_GA_ID ?? "";
+const ADSENSE_ID = process.env.NEXT_PUBLIC_ADSENSE_PUBLISHER_ID ?? "ca-pub-9318459431952179";
+const GA_ID = process.env.NEXT_PUBLIC_GA_ID ?? "G-YG587SECVX";
 
 export const viewport: Viewport = {
   width: "device-width",

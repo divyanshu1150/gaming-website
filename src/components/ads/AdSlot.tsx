@@ -8,7 +8,7 @@ interface AdSlotProps {
   slot?: string; // AdSense slot ID — set via env or prop
 }
 
-const PUBLISHER_ID = process.env.NEXT_PUBLIC_ADSENSE_PUBLISHER_ID ?? "";
+const PUBLISHER_ID = process.env.NEXT_PUBLIC_ADSENSE_PUBLISHER_ID ?? "ca-pub-9318459431952179";
 
 const DIMS: Record<string, string> = {
   banner: "w-full min-h-[90px]",
