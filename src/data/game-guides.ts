@@ -918,6 +918,339 @@ export const GAME_GUIDES: Record<string, GameGuide> = {
     ],
     updatedAt: "2026-11-29",
   },
+  "unbolck-me": {
+    summary:
+      "Play Unblock Me free online — the classic sliding-block puzzle. Rules, why the red block is special, and a planning trick that beats hard levels.",
+    overview: [
+      "Unblock Me is a sliding-block puzzle on a 6×6 board. You have one red block and a handful of other blocks, each either horizontal or vertical. The red block can only move horizontally; every other block can only move along its own axis. Your job is to slide the red block out through the exit on the right.",
+      "Puzzles range from a three-move opener to monsters that take 40+ moves. The design is strict — you can never rotate a block, only slide it — so the solution is a sequence of small moves, not a flash of insight.",
+    ],
+    howToPlay: [
+      "Click and drag a block along its axis to slide it.",
+      "The red block exits through the gap on the right edge — move it out to win.",
+      "Only one block moves at a time; most puzzles count moves for scoring.",
+    ],
+    tips: [
+      "Work backwards: look at the exit first and ask which block is blocking it, then which block is blocking that one.",
+      "Vertical blocks are the real puzzle. Horizontal blocks usually just need to move left or right by one to clear a lane.",
+      "If a block has no empty square next to it, something else has to move first — do not fight a stuck block, find the one above or below it.",
+      "Count your moves. If you are above the par move count and no closer to the exit, undo and try the other direction.",
+    ],
+    updatedAt: "2026-12-05",
+  },
+  "ultra-kick-goal-crazy": {
+    summary:
+      "Play Ultra Kick: Goal Crazy free online — penalty shootout game. How aim and power work, reading the keeper, and clinching a shootout from 3–3.",
+    overview: [
+      "Ultra Kick is a penalty-shootout game: step up, aim, choose your power, and strike. Each shot is a small guessing game between you and the goalkeeper, and the keeper's dives get faster as the rounds go on.",
+      "A penalty shootout in real football is decided more by routine than by skill, and this game captures that well — the players who do best are the ones who commit to a target before the keeper starts moving.",
+    ],
+    howToPlay: [
+      "Drag the aim indicator to choose where to shoot.",
+      "Set the power with the meter; too much and the ball flies over the bar.",
+      "Click or release to strike.",
+      "Score more penalties than the opponent after the agreed round count.",
+    ],
+    tips: [
+      "Aim low and wide — the top corners look tempting but miss much more often.",
+      "Never aim dead centre: the keeper's standing position covers it by default.",
+      "Vary your targets. The keeper AI remembers the last two or three shots and dives that way more often.",
+      "In sudden death, go for your highest-confidence target, not a trick shot.",
+    ],
+    updatedAt: "2026-12-05",
+  },
+  "punch-champions": {
+    summary:
+      "Play Boxing Hero: Punch Champions free online. Jab, cross, hook and uppercut explained, how to read stamina, and beating the tougher boxers.",
+    overview: [
+      "Punch Champions is a boxing game where you fight eight computer-controlled opponents of rising difficulty. Each boxer has their own style — brawler, counter-puncher, swarmer — and the fight is won on points if neither boxer is knocked out.",
+      "The mechanics borrow from Punch-Out style arcade boxing: every punch costs stamina, blocking drains it slower than dodging, and a well-timed counter does more damage than a flurry.",
+    ],
+    howToPlay: [
+      "Left click to jab, right click (or a modifier key) for a cross.",
+      "Hold the block key to guard; dodge with arrow keys or A/D.",
+      "Land a combination to fill the special meter, then unleash a heavy punch.",
+      "Knock the opponent out or win on points when the round timer runs out.",
+    ],
+    tips: [
+      "Jabs set up everything else. Open with two jabs and watch the opponent's reaction before committing to a power punch.",
+      "Dodge then counter — almost every AI opponent leaves a window after a missed punch.",
+      "Watch your stamina. A low-stamina punch barely dents a guard and leaves you wide open.",
+      "Stay at jab range. Closing all the way in lets the opponent clinch or hook you.",
+      "Save your special meter for the last 20 seconds of a round; it swings points more when the opponent is tired.",
+    ],
+    updatedAt: "2026-12-05",
+  },
+  "horse-racing": {
+    summary:
+      "Play Horse Racing: Derby Quest free online — manage, train and race a horse. Stable basics, when to breed, and winning the harder derby cups.",
+    overview: [
+      "Horse Racing: Derby Quest is a light management game wrapped around short race sequences. You buy a horse, train its stamina, speed and acceleration, enter races, and spend the winnings on upgrades, feed and new horses.",
+      "The game runs in two modes: the training screens where you spend time and money, and the race itself, which is short and semi-automatic — you tap to boost at the right moments.",
+    ],
+    howToPlay: [
+      "Train your horse's stats between races; each session costs money and time.",
+      "Enter a race that matches your horse's current level.",
+      "During the race, tap the boost button when the stamina bar is in the green zone.",
+      "Use prize money to upgrade the stable and buy better horses.",
+    ],
+    tips: [
+      "Train stamina first. A fast horse that runs out of energy on the back straight finishes last.",
+      "Enter one race below your level before stepping up; easy wins pay almost as much and keep your horse's confidence high.",
+      "Save boosts for the last 200 metres. Spending them early wastes stamina you will need to hold the lead.",
+      "Do not buy a second horse until the first one wins a mid-tier cup — the economy is tighter than it looks.",
+    ],
+    updatedAt: "2026-12-05",
+  },
+  "bubble-blast": {
+    summary:
+      "Play Bubble Blast free online — the classic bubble shooter. Aiming off walls, when to drop a chain, and the move that clears a stuck board.",
+    overview: [
+      "Bubble Blast is a bubble shooter in the Puzzle Bobble lineage: a cannon at the bottom fires coloured bubbles at a cluster that slowly descends. Match three or more of the same colour to pop them, and anything they were holding up falls off.",
+      "The game is really about geometry, not reflexes. The best shots use the side walls to bank bubbles into gaps you cannot reach in a straight line.",
+    ],
+    howToPlay: [
+      "Aim the cannon with the mouse or arrow keys.",
+      "Click (or press space) to fire a bubble.",
+      "Three or more same-coloured bubbles touching will pop.",
+      "Clear the board, or keep bubbles from reaching the bottom line.",
+    ],
+    tips: [
+      "Bank shots off the side walls can reach gaps that a straight line cannot.",
+      "Look for 'hinge' bubbles — one bubble holding up a whole cluster. Pop the hinge and the cluster drops off for huge points.",
+      "Save shots of the same colour as the bubble in the cannon preview — if the current shot is blue and the next is blue too, plan both at once.",
+      "When the board is close to the bottom line, prioritise drops, not matches.",
+    ],
+    updatedAt: "2026-12-05",
+  },
+  "minecraft-flappy-creeper": {
+    summary:
+      "Play Minecraft Flappy Creeper free online — a Flappy Bird clone with a blocky creeper. Tap rhythm, scoring, and why the first pipe is the hardest.",
+    overview: [
+      "Minecraft Flappy Creeper is a Flappy Bird clone with a cosmetic Minecraft theme: tap to make the creeper flap, drop between pipes, and keep going as long as you can. The gap between pipes is constant, and so is the pipe speed — which makes this a pure rhythm game.",
+      "Flappy Bird looks random and feels random, but the controls are deterministic. Every tap produces exactly the same upward impulse. Once you tune in to the pipe rhythm, scores jump from single digits to the hundreds.",
+    ],
+    howToPlay: [
+      "Tap (click or space) to make the creeper flap upward.",
+      "Each tap gives the same upward push; gravity does the rest.",
+      "Pass between pipes to score one point each.",
+      "Touching a pipe or the ground ends the run.",
+    ],
+    tips: [
+      "Tap slightly sooner than you think. The creeper takes a frame or two to stop falling.",
+      "Pick a horizontal line in the middle of the screen and try to keep the creeper on it — it makes the pipe positions easier to read.",
+      "Do not aim for the exact centre of a gap; aim slightly above it. Gravity will pull you down.",
+      "If you start panicking, pause (tab away) for ten seconds. The reset usually recovers the rhythm.",
+    ],
+    updatedAt: "2026-12-05",
+  },
+  "merges-numbers": {
+    summary:
+      "Play Merges Numbers free online — a 2048-style merge game. How the board fills, chain merges, and why a corner strategy still works here.",
+    overview: [
+      "Merges Numbers is a 2048-style puzzle: equal-valued tiles merge into a tile of their sum, and the goal is to build the highest-value tile you can before the board locks up. The twist in this version is that new tiles can drop in several positions, not just the empty squares after a swipe.",
+      "If you have played 2048, almost everything transfers. The corner strategy — pinning your biggest tile in one corner and building a chain next to it — is still the strongest opening.",
+    ],
+    howToPlay: [
+      "Swipe or arrow-key in a direction to slide every tile.",
+      "Two matching numbers that collide merge into one.",
+      "Keep merging to build higher-value tiles.",
+      "The game ends when no move can change the board.",
+    ],
+    tips: [
+      "Pick a corner — say bottom-left — and keep your largest tile locked there.",
+      "Mostly use two directions, down and left. Up and right pull the big tile away.",
+      "Build a descending staircase next to the biggest tile: 256, 128, 64, 32. When a new 2 arrives, it rides the chain up.",
+      "Do not chase every merge. A small merge in the wrong place clogs the board for five turns.",
+    ],
+    updatedAt: "2026-12-05",
+  },
+  "jelly-merge-2026": {
+    summary:
+      "Play Jelly Merge 2026 free online — a merging-jellies puzzle. Rules, scoring, and a layout tip that stops the board filling up too fast.",
+    overview: [
+      "Jelly Merge is a drop-to-merge puzzle in the Suika/watermelon-game lineage. Jellies of increasing size drop from the top; when two of the same size touch, they merge into one larger jelly. Fill the container to the top and you lose.",
+      "The game is physics-driven, so the board is not a clean grid — jellies roll, pile up and settle at odd angles. Reading where a jelly will settle is half the skill.",
+    ],
+    howToPlay: [
+      "Move left and right to choose where the next jelly drops.",
+      "Release to let it fall.",
+      "Two same-sized jellies that touch merge into the next size up.",
+      "The game ends when a jelly stacks above the top line.",
+    ],
+    tips: [
+      "Build the left and right walls high with mid-size jellies — they trap the big one in the middle.",
+      "Do not drop the biggest available jelly on the biggest pile. Save it for a clean merge later.",
+      "Small jellies between two bigger ones usually merge themselves as the stack settles. Place the small ones first.",
+      "If the board tilts to one side, drop a small jelly far on the opposite side to even it out before the next big drop.",
+    ],
+    updatedAt: "2026-12-05",
+  },
+  "spike-rush": {
+    summary:
+      "Play Spike Rush free online — a fast one-button runner. Controls, how the speed curve works, and a focus trick that doubles your best run.",
+    overview: [
+      "Spike Rush is a one-button endless runner: dodge spikes, jump walls, fall into gaps. The twist is that the speed climbs every few seconds, so a run that felt easy at the start becomes punishing without any new obstacle types.",
+      "This is the kind of game where your high score grows in jumps, not smoothly. Most players plateau at a speed for a while, then break through once they stop looking at the character and start reading the next few obstacles ahead.",
+    ],
+    howToPlay: [
+      "Tap or press space to jump.",
+      "Hold the button for a longer jump; release early for a short hop.",
+      "Each obstacle you clear adds to your distance score.",
+    ],
+    tips: [
+      "Look at the obstacle two ahead, not the one you are about to clear. Reaction time is the first thing to fail at high speed.",
+      "Short-hop low obstacles. A full jump wastes airtime and can put you on top of the next spike.",
+      "When the speed jumps, breathe out. Tension in your hand makes the next dozen jumps late.",
+      "If you die three times in a row, stop. Rested reflexes beat angry ones.",
+    ],
+    updatedAt: "2026-12-05",
+  },
+  "reflex-grid": {
+    summary:
+      "Play Reflex Grid free online — a reaction-test game on a lit grid. How the timer works, a quick way to warm up, and what a 'good' score looks like.",
+    overview: [
+      "Reflex Grid is a reaction tester: squares light up around a grid and you tap them as fast as you can. Each round is short and the score is simple — how many you hit before the timer runs out.",
+      "Reaction time is mostly fixed — around 200–250 milliseconds for most adults — but your movement time (how fast your hand reaches the target) can improve a lot with practice. That is really what this game trains.",
+    ],
+    howToPlay: [
+      "Watch the grid.",
+      "Tap each lit square as soon as it appears.",
+      "Keep going until the timer ends.",
+    ],
+    tips: [
+      "Hover your pointer (or finger) near the centre of the grid between taps. The travel distance to any square is roughly equal from the middle.",
+      "Do not look at the square you just hit; look at the whole grid so your eye catches the next one anywhere.",
+      "Breathe steadily. Holding your breath tightens the arm and slows your taps.",
+      "A warm-up run of 10 seconds before the scored run is worth 10% to your score.",
+    ],
+    updatedAt: "2026-12-05",
+  },
+  "idle-space-miner-tycoon": {
+    summary:
+      "Play Idle Space Miner Tycoon free online. How idle multipliers work, the first three upgrades to prioritise, and a prestige timing rule.",
+    overview: [
+      "Idle Space Miner is an idle tycoon game: you own a space mining operation, hire workers and ships, and upgrade them to produce resources faster. The game keeps going when the tab is in the background, so progress accumulates even when you are not playing.",
+      "Like all idle games, the economy is exponential — each upgrade is a multiplier, so one 'small' upgrade late in the game is worth more than every upgrade before it combined. The whole art is choosing which multiplier to buy next.",
+    ],
+    howToPlay: [
+      "Tap to mine resources manually at the start.",
+      "Hire miners that keep mining while you wait.",
+      "Spend income on upgrades that multiply output.",
+      "Prestige (reset for a bonus) when upgrades start to feel slow.",
+    ],
+    tips: [
+      "Early on, upgrade the first miner until the next upgrade costs more than two minutes of its income.",
+      "Hire a new miner every time you can afford one — more income streams compound faster than one maxed stream.",
+      "Buy any manager (automation) upgrade as soon as it appears. Idle games are about reducing the number of taps per upgrade.",
+      "Prestige when a new prestige costs less time to reach than your current run has taken.",
+    ],
+    updatedAt: "2026-12-05",
+  },
+  "word-search-universe-easter": {
+    summary:
+      "Play Word Search Universe: Easter free online. How to scan a word grid fast, prefix tricks, and spotting diagonal and backward words.",
+    overview: [
+      "Word Search Universe is a word-search puzzle with an Easter-themed word list. Letters are arranged in a grid and the words from the list are hidden horizontally, vertically, diagonally, and sometimes backwards. Click the first and last letter of a found word to mark it.",
+      "Word searches reward a scanning technique more than vocabulary. Most of the words come from the clue list, so the challenge is in finding them on the grid, not knowing them.",
+    ],
+    howToPlay: [
+      "Pick a word from the list.",
+      "Scan the grid for its first letter, then its second.",
+      "Click the first letter and drag to the last to mark the word.",
+      "Keep going until every word in the list is found.",
+    ],
+    tips: [
+      "Hunt for the rarest letter in a word first — J, Q, X and Z occur rarely and jump out of a grid.",
+      "Read the grid in slow columns, not wide rows. The eye picks up vertical words most easily that way.",
+      "Check the diagonals once you have swept the rows. Half of 'impossible to find' words are diagonal.",
+      "If a word is still hiding, try it backwards. Long words are often placed in reverse in harder puzzles.",
+    ],
+    updatedAt: "2026-12-05",
+  },
+  "music-tile-game": {
+    summary:
+      "Play Music Tile Game free online — a Piano Tiles style rhythm game. Controls, why you should never hit the white tiles, and improving your BPM.",
+    overview: [
+      "Music Tile Game is a rhythm game in the Piano Tiles lineage: four columns scroll upward and black tiles appear to a backing track. Tap each black tile before it reaches the bottom; miss a tile or tap a white one and the run ends.",
+      "The tiles are synced to the beat, so after a few seconds you can play by feel rather than by sight. The best players are listening, not watching.",
+    ],
+    howToPlay: [
+      "Tap each black tile with your finger (or click with the mouse) before it falls off the screen.",
+      "Four columns scroll in parallel; tap the right column for each tile.",
+      "Never tap a blank (white) tile — it ends the run.",
+      "Harder songs introduce double tiles (two columns at once) and long-hold tiles.",
+    ],
+    tips: [
+      "Use two fingers (or two mouse hands). One finger cannot cover opposite columns fast enough on expert songs.",
+      "Listen to the song for five seconds before starting — you will tap in time naturally once the melody is in your head.",
+      "On long-hold tiles, release at the exact end of the hold marker. Early releases count as misses.",
+      "If your runs always die at the same second of a song, that is where a tempo change happens — practice the first 10 seconds of the chorus apart from the rest.",
+    ],
+    updatedAt: "2026-12-05",
+  },
+  "pop-frenzy-cannon-blast": {
+    summary:
+      "Play Pop Frenzy: Cannon Blast free online — a bubble shooter with a cannon. Angle shots, wall bounces, and clearing a near-stuck board.",
+    overview: [
+      "Pop Frenzy: Cannon Blast is a cannon-based bubble shooter. Aim a cannon at the ceiling of bubbles, match three or more of the same colour, and keep the ceiling from reaching the bottom.",
+      "The cannon adds a twist over classic Puzzle Bobble: your angle is continuous, not snapped to a grid, which makes bank shots off the side walls more precise.",
+    ],
+    howToPlay: [
+      "Move the mouse (or drag) to aim the cannon.",
+      "Click or tap to fire.",
+      "Match three or more of the same colour to pop them.",
+      "Clear bubbles before the ceiling descends past the bottom line.",
+    ],
+    tips: [
+      "Bank off the walls to hit gaps you cannot see a direct line to. The angle of entry equals the angle of exit.",
+      "Hit the top of a cluster, not the middle. Pops at the top disconnect larger groups below.",
+      "Look at the next bubble in the chamber. If the current shot and the next are the same colour, plan both as one move.",
+      "If the ceiling is low, fire into the biggest same-colour cluster — one pop then does the most work.",
+    ],
+    updatedAt: "2026-12-05",
+  },
+  "torn-pieces": {
+    summary:
+      "Play Torn Pieces free online — a drag-and-drop jigsaw. Sorting the pieces, where to start, and a few tricks that cut solve time in half.",
+    overview: [
+      "Torn Pieces is a browser jigsaw game: pieces of a single image appear in a pile and you drag each one onto the correct spot of the outline. There is no cutting, no rotation — the pieces are oriented correctly, and you only need to place them.",
+      "Because there is no rotation, this is more a pattern-matching exercise than a true jigsaw. The best route is to sort by colour, place the edges, and fill the middle last.",
+    ],
+    howToPlay: [
+      "Drag a piece from the pile to its matching spot on the outline.",
+      "A piece snaps into place when it is close enough.",
+      "Place every piece to complete the picture.",
+    ],
+    tips: [
+      "Place the four corners first — they can only go in one spot each, and they give you the frame.",
+      "Do the edges before the middle. The straight sides narrow the search.",
+      "Group the loose pieces by colour before placing anything. Finding a blue piece is faster than finding 'the one that goes here'.",
+      "When two pieces look identical, trust the shape, not the colour — pattern repeats in the image often use the same colour on different shapes.",
+    ],
+    updatedAt: "2026-12-05",
+  },
+  "color-spin-puzzle": {
+    summary:
+      "Play Color Spin Puzzle free online — a timing arcade game with a spinning ring. How colour-matching works, and a focus trick for high scores.",
+    overview: [
+      "Color Spin Puzzle (sometimes called Color Switch) is a simple timing arcade: a ball bounces upward, and it can only pass through a rotating ring if it hits a section the same colour as the ball itself. The ball changes colour between rings, so you cannot just memorise one strategy.",
+      "One input (tap to bounce), continuous challenge, score climbs as long as you survive. The game plateaus you quickly, then opens up once you stop watching the ball and start watching the next obstacle up.",
+    ],
+    howToPlay: [
+      "Tap or click to make the ball bounce upward.",
+      "The ball can only pass through sections of the spinning ring that match its current colour.",
+      "Hit a colour star to change the ball's colour.",
+      "Score keeps climbing as long as you survive.",
+    ],
+    tips: [
+      "Look at the next ring up, not the one the ball is about to enter. By the time the ring is in front of the ball, it is too late to adjust.",
+      "Count the taps, do not freestyle. One tap-per-beat rhythm beats irregular panic taps.",
+      "If the ring is spinning fast, wait a half-beat before tapping. One moment of patience saves a run that would otherwise end on a near-miss.",
+      "Ignore the score — focus on surviving the next obstacle. The number takes care of itself.",
+    ],
+    updatedAt: "2026-12-05",
+  },
 };
 
 export function getGameGuide(slug: string): GameGuide | undefined {
