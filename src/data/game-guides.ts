@@ -1251,6 +1251,844 @@ export const GAME_GUIDES: Record<string, GameGuide> = {
     ],
     updatedAt: "2026-12-05",
   },
+  "air-battles": {
+    summary:
+      "Play Air Battles free online — a top-down aerial dogfighter. Controls, how enemy waves scale, and a weapon-priority list that gets you past level 10.",
+    overview: [
+      "Air Battles is a top-down arcade shooter: pilot a fighter jet, dodge enemy fire, and shoot down waves of incoming planes. Each level ends with a mini-boss that takes a pattern to beat rather than brute force.",
+      "The game uses the classic shmup flow — the longer you survive without getting hit, the stronger your weapons get, and taking damage resets you. That makes the early seconds of each level the most important.",
+    ],
+    howToPlay: [
+      "Arrow keys or WASD to move; the jet fires automatically.",
+      "Dodge enemy bullets; a hit drops you down a weapon level.",
+      "Collect power-ups for stronger weapons and extra lives.",
+      "Clear each wave to progress; defeat the boss to finish the level.",
+    ],
+    tips: [
+      "Stay in the bottom third of the screen — you see incoming planes earlier and have more time to dodge.",
+      "Do not chase power-ups into bullet streams. A missed power-up costs less than a lost life.",
+      "Against bosses, learn the one shot they always open with; the rest of the fight is a lot easier once you expect that first move.",
+      "Keep a 'safe lane' on each side of the screen and move between them — standing still invites targeted fire.",
+    ],
+    updatedAt: "2026-12-05",
+  },
+  "noobs-crazy-combo": {
+    summary:
+      "Play Noobs: Crazy Combo free online — ragdoll combat with weapon swings. How combos score, chaining attacks, and surviving the harder waves.",
+    overview: [
+      "Noobs: Crazy Combo is a ragdoll action game where you swing weapons at a crowd of blocky enemies. The scoring rewards combos: each extra hit without touching the ground multiplies your points.",
+      "The humour and the physics are the point — enemies fly in silly directions when you connect — but behind the chaos there is a real combat loop: light attacks for crowd control, heavy swings for combo finishers.",
+    ],
+    howToPlay: [
+      "Move with WASD or arrow keys.",
+      "Click to attack; different weapons have different swing patterns.",
+      "Chain hits without landing or missing to build a combo multiplier.",
+      "Clear each wave of noobs to progress.",
+    ],
+    tips: [
+      "Keep moving sideways while you swing — standing still makes you easy to surround.",
+      "Pick up new weapons as they drop; variety often beats a single upgrade for combo chains.",
+      "Group enemies together before your biggest swing — one well-timed hit on a cluster beats six on stragglers.",
+      "If a combo breaks, do not panic. Walk out of the crowd, let your health tick back, and restart the chain.",
+    ],
+    updatedAt: "2026-12-05",
+  },
+  "plane-runner-3d": {
+    summary:
+      "Play Plane Runner 3D free online — a 3D aerial runner. Steering basics, ring collection, and when to brake instead of boost.",
+    overview: [
+      "Plane Runner 3D puts you in a jet speeding along a 3D corridor of floating rings and obstacles. The plane moves forward on its own; you steer side to side and up and down to collect rings and dodge terrain.",
+      "The game runs long — levels keep going for several minutes — so pacing matters. Riding full boost from the start burns your fuel and leaves you clipping obstacles halfway through.",
+    ],
+    howToPlay: [
+      "Arrow keys or WASD to steer the plane in four directions.",
+      "Pass through rings to score and top up your boost.",
+      "Avoid walls, mountains and other planes.",
+      "Reach the end of the level without crashing.",
+    ],
+    tips: [
+      "Drop boost before a tight passage — you have more control at cruise speed, and the rings are worth more than the time saved.",
+      "Read the next bend from a distance; snap decisions at high speed clip corners every time.",
+      "Collect rings in the centre of the corridor, not at the edges. Edge rings often sit next to walls.",
+      "If you feel lost, level out horizontally for a second. The screen reorients and the next obstacle becomes clear.",
+    ],
+    updatedAt: "2026-12-05",
+  },
+  "color-bubble-shooter": {
+    summary:
+      "Play Color Bubble Shooter free online — a classic match-3 bubble shooter. Aiming, wall banks, and clearing the trickiest level layouts.",
+    overview: [
+      "Color Bubble Shooter is a traditional bubble shooter in the Puzzle Bobble lineage, with a colourful theme and a straightforward level structure. Match three or more same-coloured bubbles to pop them and work your way through dozens of levels.",
+      "This is the kind of game where almost every miss is a geometry problem, not a speed problem. The cannon fires on your schedule, so take the extra second to plan the bank shot.",
+    ],
+    howToPlay: [
+      "Aim with the mouse or finger.",
+      "Click to fire; bubbles bounce off the side walls.",
+      "Three or more same-coloured bubbles touching will pop.",
+      "Clear all the bubbles (or the key objective) to finish a level.",
+    ],
+    tips: [
+      "Hit the top of a cluster, not the middle. Breaking the top disconnects everything hanging from it.",
+      "Use side-wall banks for bubbles that are blocked in a straight line — the angle of incidence equals the angle of reflection.",
+      "Study the preview of the next bubble; if it matches the current one, plan both shots together.",
+      "On levels with a shot limit, the last two shots almost always need to clear hangers, not make new matches.",
+    ],
+    updatedAt: "2026-12-05",
+  },
+  "tower-defender": {
+    summary:
+      "Play Tower Defender free online — a hero defence shooter. Movement, weapon choice, and a build order that holds back the late waves.",
+    overview: [
+      "Tower Defender is a top-down action game where you play a hero defending a central point from waves of enemies. Between waves you spend money on weapons, towers and upgrades, then switch back to combat.",
+      "The tension in any tower-defence-with-a-hero game is between buying towers (which fight for you while you move) and buying personal upgrades (which make you deadlier but can only be in one place). A balanced build does both.",
+    ],
+    howToPlay: [
+      "Move with WASD or arrow keys; click to shoot.",
+      "Between waves, spend coins on towers, upgrades and healing.",
+      "Place towers on the enemy approach paths — they fire automatically.",
+      "Keep the central objective alive to win the wave.",
+    ],
+    tips: [
+      "Buy one tower every wave, even if a weapon upgrade looks more tempting. Towers compound over time.",
+      "Slow-but-strong towers (mortars, ice) belong at the far end of the path, fast towers (machine guns) near the base.",
+      "Save healing items for late in a wave, not at the first hit of damage — enemy damage scales up near the end.",
+      "If a wave gets through, do not sell your towers. Instead, add one more in the gap they broke through.",
+    ],
+    updatedAt: "2026-12-05",
+  },
+  "bullet-man-master-3d": {
+    summary:
+      "Play Bullet Man Master 3D free online — aim-and-shoot action with limited ammo. Priority targets, how ammo pickups work, and nailing tough levels.",
+    overview: [
+      "Bullet Man Master 3D is an aim-and-shoot puzzle game: each level gives you a small pool of bullets and a scene full of targets. You line up shots, trigger ricochets, and clear every enemy with your limited ammo.",
+      "The game is really a logic puzzle in a shooter's clothing. Reflexes matter less than reading the scene — which shot triggers a chain, and which target you leave for last.",
+    ],
+    howToPlay: [
+      "Aim with the mouse; click to fire.",
+      "Each shot uses one bullet from a limited pool.",
+      "Chain shots by shooting objects that trigger others (barrels, pulleys).",
+      "Clear every enemy before you run out of ammo to pass the level.",
+    ],
+    tips: [
+      "Count enemies before you shoot. If you have five bullets and six targets, you need a chain.",
+      "Red barrels, hanging crates and loose ropes are chain triggers — look for them before firing.",
+      "Shoot the closest enemy only if nothing else in the scene would set off a chain — otherwise save the bullet for the setup.",
+      "If a level feels impossible, restart and try a completely different first shot. The solution is usually unusual.",
+    ],
+    updatedAt: "2026-12-05",
+  },
+  "get-rich-in": {
+    summary:
+      "Play Get Rich In free online — a Plinko-style drop game based on viral memes. How multipliers work, when to drop, and keeping your bankroll alive.",
+    overview: [
+      "Get Rich In is a Plinko-style game: drop a coin from the top, watch it bounce down a pegboard, and claim the multiplier under where it lands. Multipliers at the far edges are the biggest, in the middle the smallest or even losses.",
+      "Like all pegboard games, the outcome of any single drop is partly random, but your long-term expected value is set by which slot distribution the designer chose. Patterns and streaks are illusions — each drop is independent.",
+    ],
+    howToPlay: [
+      "Choose a bet amount and the slot layout.",
+      "Click or tap to drop the coin.",
+      "Watch where it lands and collect the multiplier.",
+      "Keep dropping until you cash out or run out.",
+    ],
+    tips: [
+      "Set a loss limit before you start — the game is more fun when you commit to a stopping point.",
+      "Do not chase losses with bigger bets. The next drop is not more likely to be a win because the last three were losses.",
+      "Smaller, more frequent bets smooth out the variance; one giant bet is a coin flip either way.",
+      "Drop from the exact centre most of the time — the extreme multipliers are rare, but the middle has the lowest house edge.",
+    ],
+    updatedAt: "2026-12-05",
+  },
+  "goods-sorting-shopping-master": {
+    summary:
+      "Play Goods Sorting Shopping Master free online — a tile-matching sort puzzle. How to read a cluttered shelf, and a clearing order that stops jams.",
+    overview: [
+      "Goods Sorting Shopping Master is a sort-and-match puzzle: supermarket shelves fill with mixed items, and you drag them into same-type groups. Three identical items in a row disappear from the board.",
+      "Sort puzzles jam when you place an item where a different same-type cluster was forming. The trick is planning three or four moves ahead, not just the next match.",
+    ],
+    howToPlay: [
+      "Drag items from the pile to the shelf slots.",
+      "Three same-type items in one slot clear and score points.",
+      "Keep clearing until the level target is met.",
+      "The level ends when the shelves run out of free slots.",
+    ],
+    tips: [
+      "Reserve the two end slots for 'overflow' items that have only one copy on screen — they are easy to forget and fast to jam.",
+      "If you see two of an item visible in the pile, place one. If you see only one, stash it instead of placing it.",
+      "Clear matches as soon as they are ready, even if you were planning a bigger combo — open space is more valuable than a 4-match.",
+      "When stuck, undo rather than guess; most sort puzzles penalise bad placements more than restarts.",
+    ],
+    updatedAt: "2026-12-05",
+  },
+  "trump-the-ragdoll": {
+    summary:
+      "Play Trump the Ragdoll free online — a physics-based ragdoll sandbox. How the damage meter works, chaining destruction, and weapon combos.",
+    overview: [
+      "Trump the Ragdoll is a physics-based destruction game: you rag-doll a cartoon character around a 2D scene using weapons, projectiles and traps, with a damage meter that grows the longer the chaos continues.",
+      "It is a sandbox more than a traditional game — there is no fail state to worry about, just a goal of maxing the damage meter. The strategy is about chaining effects so one trap kicks off two or three more.",
+    ],
+    howToPlay: [
+      "Select a weapon or trap from the sidebar.",
+      "Click in the scene to place it or launch the attack.",
+      "Each hit adds to the damage meter at the top.",
+      "Clear the goal to unlock the next scene.",
+    ],
+    tips: [
+      "Set up a chain before you fire the first shot. An explosion that flings the ragdoll into a spike beats a direct hit.",
+      "Save the biggest weapons for when the ragdoll is already mid-air — in-air hits do more because of the momentum maths.",
+      "Barrels, pendulums and spike beds are chain triggers. Place these first.",
+      "If you are close to the damage target, slow down. Rushing the last 10% usually ends the run.",
+    ],
+    updatedAt: "2026-12-05",
+  },
+  "magic-water-sort-color-puzzle": {
+    summary:
+      "Play Magic Water Sort free online — a colour-sort liquid puzzle. Rules, why one empty tube is critical, and solving the hardest levels.",
+    overview: [
+      "Magic Water Sort is a water-sorting puzzle: coloured liquid is split between tubes, and you pour from one tube to another with the aim of getting each tube to one single colour. You can only pour onto the same colour or into an empty tube.",
+      "These puzzles look fiddly but are strict. There is almost always a solution that uses the empty tube as a workspace — if you are stuck, you are probably trying to pour the wrong colour too early.",
+    ],
+    howToPlay: [
+      "Click a source tube, then a destination tube to pour.",
+      "You can only pour onto the same colour or into an empty tube.",
+      "A full tube of one colour locks in that colour.",
+      "Sort every tube to a single colour to finish the level.",
+    ],
+    tips: [
+      "Always keep at least one empty tube — it is your only workspace. Filling it too early traps you.",
+      "Pour the smallest colour groups first; they free the most space for the next move.",
+      "If a colour is split across three tubes, leave it until two of them are bigger — merging small shares is wasted moves.",
+      "When you are stuck, undo back two or three moves rather than starting over; the mistake is almost always nearby.",
+    ],
+    updatedAt: "2026-12-05",
+  },
+  "techtiles": {
+    summary:
+      "Play TechTiles free online — a match-3 puzzle with computer parts as tiles. Rules, combo matches, and clearing a locked board.",
+    overview: [
+      "TechTiles is a match-3 puzzle game themed around computer parts: mice, keyboards, monitors, CPUs. Swap adjacent tiles so three or more of the same part line up and they vanish.",
+      "The tech theme is cosmetic — the mechanics are standard match-3. What makes a particular match-3 game easy or hard is the level objectives (scores, obstacles, specific tiles) more than the swap rules.",
+    ],
+    howToPlay: [
+      "Drag or click two adjacent tiles to swap them.",
+      "Three or more of the same tile in a row or column disappear.",
+      "New tiles fall in from the top.",
+      "Hit the level's score or objective within the move limit.",
+    ],
+    tips: [
+      "Four in a row makes a special tile that clears a line. Five makes one that clears the whole row and column.",
+      "Set up matches at the bottom of the board. Clears cascade upward, and chain reactions multiply your score.",
+      "Do not make a match just because you can — if it breaks a setup, play the other swap first.",
+      "Watch the moves counter. If three moves are left and the target is far, play for specials, not score.",
+    ],
+    updatedAt: "2026-12-05",
+  },
+  "brain-train-puzzle-game": {
+    summary:
+      "Play Brain Train Puzzle Game free online — mini-puzzles to warm up the mind. The puzzle types, scoring, and a daily routine that actually helps.",
+    overview: [
+      "Brain Train is a collection of short mental puzzles — memory sequences, simple maths, pattern completions — played one after another. Each puzzle gives a small score, and the game tracks your 'brain age' over time.",
+      "'Brain-training' games have mixed research behind them: they do make you better at the specific puzzles, but the effect rarely transfers to general intelligence. The honest reason to play is that the puzzles are fun and quick.",
+    ],
+    howToPlay: [
+      "Pick a puzzle category from the menu.",
+      "Answer as many prompts as you can within the time.",
+      "A correct answer adds to your score; a wrong one costs you.",
+      "Your average across categories gives your 'brain age' for the session.",
+    ],
+    tips: [
+      "Do one quick session a day rather than one long one a week — short, frequent reps are how you actually improve at a specific task.",
+      "On memory puzzles, say the sequence aloud. Hearing it alongside seeing it doubles the recall rate.",
+      "On maths puzzles, round first, then adjust: 47+38 is '50+40 minus 5' faster than it is a direct add.",
+      "Do not chase a single high score. Consistency over ten sessions beats one lucky run.",
+    ],
+    updatedAt: "2026-12-05",
+  },
+  "ball-color-smash": {
+    summary:
+      "Play Ball Color Smash free online — a reflex colour-matching arcade game. How the colour switch works, and a focus trick for long runs.",
+    overview: [
+      "Ball Color Smash is a colour-matching reflex game: a ball flies toward incoming obstacles, and it can only pass through obstacles that match its current colour. Tap to change the ball's colour between red, blue, green and yellow.",
+      "The game is one input (the colour switch) and one obstacle at a time. It plateaus fast and then opens up once you stop reading the ball and start reading two obstacles ahead.",
+    ],
+    howToPlay: [
+      "Tap or click to cycle the ball through colours.",
+      "Match the ball's colour to the obstacle's colour to pass through.",
+      "A mismatch ends the run.",
+      "Score climbs as long as you survive.",
+    ],
+    tips: [
+      "Look at the next obstacle, not the one about to hit the ball — by then your reaction is too late.",
+      "If you miss the right colour, do not keep tapping. One tap at the right time beats ten in a row.",
+      "The ball's current colour is visible in the corner of the screen. Use it to plan the next tap before the obstacle is visible.",
+      "Short breaks matter. A ten-minute pause between runs resets your focus and lifts your scores.",
+    ],
+    updatedAt: "2026-12-05",
+  },
+  "police-here": {
+    summary:
+      "Play Police Here free online — a chase and catch puzzle. Steering basics, how thieves run, and a timing trick that ends chases fast.",
+    overview: [
+      "Police Here is a top-down chase game: you play a police officer in a car, chasing thieves across a maze of streets. Catch each one before they escape off the side of the map.",
+      "The thieves run on simple AI — they always turn away from you if they can. That makes the game more about cutting off exits than about raw speed.",
+    ],
+    howToPlay: [
+      "Use arrow keys or WASD to drive the police car.",
+      "Chase thieves through the streets.",
+      "Catch each thief by touching them before they escape.",
+      "Clear all thieves to finish the level.",
+    ],
+    tips: [
+      "Do not chase directly — anticipate the turn. Cut across one street ahead to corner the thief.",
+      "Use the map borders to your advantage. A thief heading for the edge has fewer escape options.",
+      "Catch the nearest thief first. Hunting the farthest one usually lets the near ones escape.",
+      "Short, sharp turns beat wide ones. Over-steering loses more time than braking does.",
+    ],
+    updatedAt: "2026-12-05",
+  },
+  "grid3": {
+    summary:
+      "Play Grid3 free online — classic 3×3 Tic-Tac-Toe. Rules, the only opening that cannot lose, and how two good players always draw.",
+    overview: [
+      "Grid3 is Tic-Tac-Toe: a 3×3 grid, X and O alternating moves, the first player to get three in a row wins. Despite the simplicity, the game has been formally solved: with perfect play, X always wins or draws, and O draws or loses.",
+      "There are only nine squares, which means a human can hold the entire game tree in their head with a little practice. Two players who know the rules will draw every single game.",
+    ],
+    howToPlay: [
+      "X moves first; then O and X alternate.",
+      "Click an empty square to place your mark there.",
+      "Three in a row (horizontal, vertical or diagonal) wins.",
+      "If every square is filled with no winner, the game is a draw.",
+    ],
+    tips: [
+      "As X, open in the centre. This gives the most lines (four) to work with.",
+      "As O, respond to a centre X with a corner, and to a corner X with the centre.",
+      "Create a 'fork' — a setup with two ways to win on the next move. Your opponent can only block one.",
+      "When defending, prevent forks even if you cannot win yourself. A drawn game beats a lost one.",
+    ],
+    updatedAt: "2026-12-05",
+  },
+  "zoologic": {
+    summary:
+      "Play ZooLogic free online — a shadow-matching logic puzzle. Rules, how the hints work, and quick pattern-recognition for the harder levels.",
+    overview: [
+      "ZooLogic is a shadow-matching puzzle: silhouettes of animals and objects appear on one side, full-colour pictures on the other, and you draw lines between each shadow and its match. The levels add new animals and tighten the time limit as you go.",
+      "The core skill is visual pattern recognition — finding a shape fast — which is a surprisingly trainable skill. People who play these games every day get noticeably faster within a week.",
+    ],
+    howToPlay: [
+      "Look at the shadow and find the matching picture.",
+      "Drag a line from the shadow to the picture.",
+      "Match every pair before the timer runs out.",
+    ],
+    tips: [
+      "Scan for the most unusual shape first — a giraffe or an elephant stands out and sets your frame of reference.",
+      "Group similar shadows mentally (all birds, all mammals) before matching. It cuts your search space.",
+      "If a shadow is ambiguous, skip it and come back. The last few pairs usually solve themselves by elimination.",
+      "Do not hover over every option — move your eyes faster than your mouse.",
+    ],
+    updatedAt: "2026-12-05",
+  },
+  "hyper-wave-trial": {
+    summary:
+      "Play Hyper Wave Trial free online — a wavy one-button runner. Controls, how to read ramps, and a rhythm that gets you to the end of each level.",
+    overview: [
+      "Hyper Wave Trial is a one-button obstacle course: the wave moves forward on its own, and you tap to make it jump. Obstacles, ramps and coin lines fill each level.",
+      "The 'wave' character is really a stand-in for your timing — everything else is fixed. The game improves the more you treat it as a rhythm puzzle rather than a reflex test.",
+    ],
+    howToPlay: [
+      "Tap or click to make the wave jump.",
+      "Longer press means a higher jump.",
+      "Collect coins and avoid obstacles.",
+      "Reach the end of each level to progress.",
+    ],
+    tips: [
+      "Tap on the beat of the background music if there is one — the level is almost always timed to it.",
+      "Short-hop low obstacles. Full jumps overshoot and put you on top of the next obstacle.",
+      "If you die at the same ramp twice, change the length of your tap, not your timing.",
+      "Coins near the top of the screen are optional. If the layout is dense, skip them for safety.",
+    ],
+    updatedAt: "2026-12-05",
+  },
+  "sugar-rush-tower": {
+    summary:
+      "Play Sugar Rush Tower free online — stack candies into a wobbly tower. Physics basics, timing drops, and recovery after a bad stack.",
+    overview: [
+      "Sugar Rush Tower is a physics stacking game: candies of different shapes drop from above, and you decide where to release each one. The tower wobbles under its own weight, and a misjudged piece sends the whole stack tumbling.",
+      "The scoring rewards height, but height is only possible with a solid base. The best runs in stacking games start with wide, flat pieces at the bottom, no matter how tempting a tall piece looks.",
+    ],
+    howToPlay: [
+      "Move the candy left or right as it hovers.",
+      "Release to drop the piece onto the stack.",
+      "Each stacked piece adds to your height score.",
+      "Knock the tower over and the run ends.",
+    ],
+    tips: [
+      "Build a flat two- or three-piece base before you go tall. Wide and low is forgiving.",
+      "Use round candies in the middle and flat ones at the top — rounds roll, flats stay.",
+      "If the tower is leaning, drop the next piece on the lighter side to counterbalance. Chasing the lean makes it worse.",
+      "A near-miss costs more than a cautious drop. Slow down when the tower is tall.",
+    ],
+    updatedAt: "2026-12-05",
+  },
+  "roof-rush-3d": {
+    summary:
+      "Play Roof Rush 3D free online — a pole-vault rooftop runner. Pole mechanics, jump timing, and nailing the big gaps on the later rooftops.",
+    overview: [
+      "Roof Rush 3D is a 3D endless runner where you hop across rooftops using a pole for the longer jumps. The pole swings from a touch input and carries you forward, Pitfall-style.",
+      "The twist over standard runners is that the pole gives you extra control — you choose when to plant it and when to release. That doubles the skill ceiling but means wasted poles end runs fast.",
+    ],
+    howToPlay: [
+      "Swipe or arrow-key to move left and right on the rooftop.",
+      "Tap at the roof edge to plant the pole and swing across a gap.",
+      "Release at the right moment to land on the next roof.",
+      "Fall between rooftops and the run ends.",
+    ],
+    tips: [
+      "Plant the pole at the very edge, not early. Early planting shortens the jump.",
+      "Release at the peak of the swing for maximum distance. Early releases drop you short.",
+      "Side-step to pick up coins near the middle of the roof, not the edges. Edge coins often lead into a bad angle for the next jump.",
+      "If a gap looks too wide, slow down (short steps before the edge) and plant the pole early — safer than full speed and a miss.",
+    ],
+    updatedAt: "2026-12-05",
+  },
+  "orbit-rush-3d": {
+    summary:
+      "Play Orbit Rush 3D free online — a rotating-tunnel dodge game. Controls, how the rings scale, and a focus trick that pushes your high score.",
+    overview: [
+      "Orbit Rush 3D puts you inside a rotating tube: you steer a ball around the inside of the tunnel to dodge ring obstacles that come rushing toward you. The tunnel rotates independently of your ball, so the gap to aim for is constantly moving.",
+      "This is really a reaction and anticipation game. The ring that is about to hit you is already too late to plan — the useful attention goes to the ring behind it.",
+    ],
+    howToPlay: [
+      "Steer the ball left or right around the tunnel wall.",
+      "Line up with the gap in each incoming ring.",
+      "Collect bonus pickups when they appear.",
+      "A ring hit ends the run.",
+    ],
+    tips: [
+      "Look two rings ahead, not the one about to hit. By the time a ring is close, your window to steer is already small.",
+      "Small, continuous movements beat sudden swerves. Over-correction is the main cause of near-miss hits.",
+      "If the rings spin fast, hold your position and let a safe one come to you rather than chasing.",
+      "Breathe out before a dense cluster. Tense hands make jerky inputs.",
+    ],
+    updatedAt: "2026-12-05",
+  },
+  "how-high": {
+    summary:
+      "Play How High free online — a bouncing vertical climber. Controls, platform physics, and a technique for not falling off the tricky ledges.",
+    overview: [
+      "How High is a vertical climbing game: your character bounces automatically, and you steer left and right between platforms to climb higher. The screen scrolls up as you climb, and anything you fall past is gone.",
+      "The game is forgiving at first — platforms are wide and close together — then narrows and spreads out. Most runs end on a platform you misread, not one you misclicked.",
+    ],
+    howToPlay: [
+      "Steer left and right with arrow keys, A/D or touch.",
+      "Your character bounces on its own.",
+      "Land on each platform to climb higher.",
+      "Miss a platform and fall off the bottom and the run ends.",
+    ],
+    tips: [
+      "Land near the middle of a platform, not the edge. Edge landings bounce you off at an angle you did not plan.",
+      "Look at the platform above the one you are landing on — plan both jumps as a pair.",
+      "Small movements near platforms, big arcs between them. Over-steering mid-air is the main killer.",
+      "If a run feels off, stop. Start a new run instead of grinding through the frustration.",
+    ],
+    updatedAt: "2026-12-05",
+  },
+  "split": {
+    summary:
+      "Play SPLIT free online — an underwater survival game with a magical bubble. Movement, how the bubble shrinks and grows, and surviving the depths.",
+    overview: [
+      "SPLIT is a short underwater survival game: you control a magical bubble rising from the depths of the ocean. Collect positive items (air, growth), dodge hazards (spikes, predators) that shrink the bubble, and see how high you can rise.",
+      "The game is calmer than the usual browser action game — the controls are smooth and the pace is steady. It rewards reading the layout, not reflexes.",
+    ],
+    howToPlay: [
+      "Steer the bubble left and right as it rises.",
+      "Collect good items to grow; avoid obstacles that shrink.",
+      "The bubble bursts if it gets too small or hits a hazard.",
+    ],
+    tips: [
+      "A bigger bubble is slower to steer. Stay medium-sized where the hazards are dense.",
+      "Air pickups are the most valuable — chase them over coins.",
+      "If two hazards are close, go between them rather than around. The water pushes you less at the centre of a gap.",
+      "Short runs beat long ones — the deepest you reach is almost always within the first ten seconds of focused play.",
+    ],
+    updatedAt: "2026-12-05",
+  },
+  "colosseum-battle": {
+    summary:
+      "Play Colosseum Battle free online — a gladiator survival game against tigers. Weapons, dodging, and the rhythm that keeps you alive longest.",
+    overview: [
+      "Colosseum Battle is a Rome-themed arena survival game: you play a gladiator in the Colosseum, and waves of tigers (and eventually tougher beasts) attack you. Weapons drop from the crowd, and you swap between them as the old one breaks.",
+      "The whole appeal is the back-and-forth rhythm: swing, dodge, swing, dodge. Players who try to tank hits die fast; players who dance around the edges last long into the waves.",
+    ],
+    howToPlay: [
+      "Move with WASD or arrow keys; click to attack.",
+      "Pick up weapons as they drop.",
+      "Dodge the tigers' lunges.",
+      "Survive as many waves as possible.",
+    ],
+    tips: [
+      "Stay near the centre of the arena. Cornering yourself against a wall traps you.",
+      "A tiger always lunges before biting — step sideways when you see the wind-up.",
+      "Save your strongest weapon for the pack waves, not the single-tiger ones.",
+      "Short, controlled swings beat flailing. Overcommitting to a swing leaves you open.",
+    ],
+    updatedAt: "2026-12-05",
+  },
+  "neon-switch": {
+    summary:
+      "Play Neon Switch free online — a colour-matching ring jumper. How the shape changes work, timing taps, and getting past the fast-rotation levels.",
+    overview: [
+      "Neon Switch is a fast-paced arcade game: you control a glowing shape jumping through neon rings. Each ring has coloured sections, and you can only pass through a section that matches your shape's current colour. Taps trigger jumps and change colour.",
+      "The game combines a colour-match challenge with a jump timer, which means every mistake has two possible causes. Isolating them (am I jumping late, or on the wrong colour?) is what unlocks higher scores.",
+    ],
+    howToPlay: [
+      "Tap to jump; the shape rises and falls automatically.",
+      "Pass through the correct-coloured section of each ring.",
+      "Pick up colour-switch stars to change the shape's colour.",
+      "Hit a wrong colour or miss a ring to end the run.",
+    ],
+    tips: [
+      "Watch the next ring's colour while jumping through the current one — otherwise you will not have time to react.",
+      "Short taps for small jumps, long taps for big ones. Tapping harder does nothing.",
+      "If the rings are rotating fast, let one pass and aim for the next slower window instead of forcing a tight gap.",
+      "Count the colour switches — missing a star means two more rings in the current colour.",
+    ],
+    updatedAt: "2026-12-05",
+  },
+  "crosswalk-chaos": {
+    summary:
+      "Play Crosswalk Chaos free online — guide a group of people across busy streets. Lane reading, group management, and surviving the late streets.",
+    overview: [
+      "Crosswalk Chaos is a Frogger-style street crossing game: you lead a group of people across lanes of fast-moving traffic. Lose too many and the level fails.",
+      "The twist over classic Frogger is the group — you do not just move one character but several, which means you have to leave some behind in the safe zones and come back for them later.",
+    ],
+    howToPlay: [
+      "Steer your group with arrow keys or swipes.",
+      "Time crossings between cars.",
+      "Use the safe zones between lanes to regroup.",
+      "Reach the far side with enough of the group to pass the level.",
+    ],
+    tips: [
+      "Leave the slowest members in a safe zone and shepherd the leaders across first — then come back.",
+      "Read the lane rhythm — most traffic in these games is timed, not random.",
+      "Do not cross on a yellow (warning) light — the gap closes just as you reach the middle.",
+      "If the group is too spread out, pause and wait for the stragglers. Splitting too thin loses more people than a slow level does.",
+    ],
+    updatedAt: "2026-12-05",
+  },
+  "zippy-bird": {
+    summary:
+      "Play Zippy Bird free online — a Flappy Bird clone with faster pipes. Tap timing, pipe reading, and the rhythm that pushes your score past 50.",
+    overview: [
+      "Zippy Bird is a fast-paced Flappy Bird clone: tap to flap, drop between pipes, keep going. The controls are deterministic — every tap gives the same upward push.",
+      "The 'random' feel of the pipes is a feel, not a fact. Pipe gap heights follow a pattern based on the last few pipes; after a dozen pipes, you can almost anticipate the next gap.",
+    ],
+    howToPlay: [
+      "Tap (click or space) to flap upward.",
+      "Each tap is a fixed upward impulse; gravity does the rest.",
+      "Pass through a pipe gap to score a point.",
+      "A pipe or ground hit ends the run.",
+    ],
+    tips: [
+      "Tap slightly earlier than feels right — the bird takes a frame or two to stop falling.",
+      "Pick a 'lane' in the middle of the screen and tap to stay near it. It makes the pipe positions easier to read.",
+      "Aim slightly above the centre of each gap. Gravity pulls you down into the sweet spot.",
+      "If panic sets in, take a ten-second break. Resetting the rhythm beats grinding through.",
+    ],
+    updatedAt: "2026-12-05",
+  },
+  "vr-poker": {
+    summary:
+      "Play VR Poker free online — browser Texas Hold'em against AI. Rules, hand ranks, and a basic strategy that beats loose beginner tables.",
+    overview: [
+      "VR Poker is a Texas Hold'em game against computer opponents. The rules are standard Hold'em: each player gets two private cards, five community cards are dealt in stages (flop, turn, river), and the best five-card hand wins the pot.",
+      "Against AI, the simplest winning strategy is to play tighter than the opponents. Most browser poker AIs call too much and bluff too rarely, which means you profit from folding weak hands and betting your strong ones.",
+    ],
+    howToPlay: [
+      "Each round, click Call, Raise or Fold based on your cards.",
+      "After the flop, turn and river, a new betting round begins.",
+      "The best five-card poker hand at showdown wins the pot.",
+      "Run out of chips and the game ends.",
+    ],
+    tips: [
+      "Fold more than you play. In Hold'em, fewer than a quarter of hands are worth betting with.",
+      "Raise with pairs, high-card combos (A-K, A-Q) and suited connectors. Fold low disconnected cards.",
+      "After the flop, if your hand did not improve and the board is scary, fold. Chasing weak hands bleeds chips.",
+      "Watch bet sizes — a sudden big bet from an AI usually means it hit a good hand.",
+    ],
+    updatedAt: "2026-12-05",
+  },
+  "soccer-drop-game": {
+    summary:
+      "Play Soccer Drop free online — physics-based football with a dropping ball. Physics, scoring from odd angles, and nailing the harder levels.",
+    overview: [
+      "Soccer Drop is a physics puzzle wrapped in football: a ball drops from above, hits bumpers, ramps and goalkeepers, and your job is to land it in the goal. Every level uses the same physics but a new layout.",
+      "The game rewards planning the first hit — where the ball lands first sets up the rest of the trajectory. Players who try to steer the ball mid-flight rarely clear the harder levels.",
+    ],
+    howToPlay: [
+      "Drag or click to aim the ball's drop point.",
+      "Release to drop.",
+      "Watch the ball bounce; the goal lights up when you score.",
+      "Each level has a star target based on how clean your shot is.",
+    ],
+    tips: [
+      "Aim for an obstacle that redirects the ball, not the goal directly. Most levels require at least one bounce.",
+      "Round ramps are more predictable than square edges. Prefer them when both are available.",
+      "If the keeper covers the goal, aim to pass the ball high over the top or low under a gap.",
+      "Restart often — Soccer Drop punishes bad opening shots more than failed late ones.",
+    ],
+    updatedAt: "2026-12-05",
+  },
+  "goal-guard": {
+    summary:
+      "Play Goal Guard free online — a 2D goalkeeper arcade game. How to read a striker's shot, diving timing, and surviving the harder waves.",
+    overview: [
+      "Goal Guard is a goalkeeper game: strikers take shots at your goal, and you dive or jump to block each one. Each successful save increases the shot speed slightly.",
+      "The game is really about reading cues before the shot — the striker's run-up angle, their windup — rather than reacting to the ball itself. Elite shots are too fast to react to; prediction is everything.",
+    ],
+    howToPlay: [
+      "Press left or right to dive.",
+      "Press up to jump; down to crouch.",
+      "Each save earns points; a goal ends the wave.",
+      "Survive as many shots as possible.",
+    ],
+    tips: [
+      "Watch the striker's foot before the shot — it usually points where the ball will go.",
+      "Do not dive too early. A late dive lets you see the shot's angle; early commits get beaten.",
+      "Jump for high shots, dive for low. Goalkeepers who dive to everything let simple chips in.",
+      "Breathe between shots. Tension slows your reactions more than you realise.",
+    ],
+    updatedAt: "2026-12-05",
+  },
+  "leisure-golf": {
+    summary:
+      "Play Leisure Golf free online — a relaxing 3D mini-golf. Aim, power control, and reading the slopes that otherwise send your ball off the green.",
+    overview: [
+      "Leisure Golf is a 3D mini-golf game: aim the putter, choose your power, and tap each hole in as few strokes as possible. The courses are more varied than real mini-golf — windmills, bridges, loops.",
+      "The strategic game is about club selection and reading slopes. The flashy obstacles are usually easier than the subtle slopes that quietly roll your ball away from the hole.",
+    ],
+    howToPlay: [
+      "Drag to aim.",
+      "Set the power with the power meter.",
+      "Release to swing.",
+      "Sink the ball in as few strokes as possible.",
+    ],
+    tips: [
+      "Read the slope before you aim. A perfect-power shot on a sloped green lands metres from where you expected.",
+      "Low power first. If the ball stops short, your next shot is still playable; too much power lands you in the rough.",
+      "Aim slightly uphill of the hole on sloped greens. The ball drifts downhill as it slows.",
+      "On looped or windmill holes, timing matters more than power — wait for the opening to line up before firing.",
+    ],
+    updatedAt: "2026-12-05",
+  },
+  "kigali-drift-king": {
+    summary:
+      "Play Kigali Drift King free online — endless drift racing through Kigali. Drift physics, combo multipliers, and the line that holds the longest slide.",
+    overview: [
+      "Kigali Drift King is an endless drift racer set in the hills of Kigali: hold left and right to steer, drift through curves for combo multipliers, and see how far you can go before crashing.",
+      "The appeal of any drift racer is the sideways feel of the car. The scoring demands long, smooth slides rather than hard brakes into corners.",
+    ],
+    howToPlay: [
+      "Hold left or right to steer and drift.",
+      "Release to straighten.",
+      "Keep the drift alive through each bend for combo points.",
+      "Hit a wall and the run ends.",
+    ],
+    tips: [
+      "Enter a corner wide and cut tight at the apex — classic racing line, works for drifting too.",
+      "Chain two drifts in one bend by briefly straightening between them — longer combos, not just longer drifts.",
+      "Do not fight the drift. If the car starts to spin, accept it and reset the angle rather than counter-steering too hard.",
+      "Short bursts of throttle beat flat-out. Flat-out at every bend ends the run on the third one.",
+    ],
+    updatedAt: "2026-12-05",
+  },
+  "skill-driver-game": {
+    summary:
+      "Play Skill Driver Game free online — stunt driving on narrow tracks. Steering balance, momentum, and clearing the harder air-stunt levels.",
+    overview: [
+      "Skill Driver is a precision-driving game: narrow elevated tracks, tight turns, big air stunts. One wheel off and the car falls.",
+      "The genre rewards smooth inputs more than fast reflexes. Jerky steering flings the car at the worst possible moment, but tiny continuous corrections keep it on the ribbon.",
+    ],
+    howToPlay: [
+      "Steer with arrow keys or WASD.",
+      "Accelerate smoothly; brake into tight bends.",
+      "Jump across gaps by hitting ramps at the right speed.",
+      "Reach the end of the track without falling.",
+    ],
+    tips: [
+      "Slow down for the first bend of every section — you learn the feel at low speed, and that feel transfers.",
+      "Stay in the middle of the track; the edges are where mistakes end the run.",
+      "On big jumps, hit the ramp flat — no steering input during takeoff.",
+      "Short steering taps, not held turns. A long hold always oversteers on a narrow track.",
+    ],
+    updatedAt: "2026-12-05",
+  },
+  "extreme-monster-truck": {
+    summary:
+      "Play Extreme Monster Truck free online — monster-truck offroad racer. Suspension physics, landing big jumps, and smashing through the harder tracks.",
+    overview: [
+      "Extreme Monster Truck is an offroad racer with big-wheeled monster trucks: smash through obstacles, launch over ramps, and finish each track. The suspension soaks up small bumps but does not save you from a bad landing on a tall drop.",
+      "Monster truck games live or die on their jump physics. Hit a ramp flat and you glide; hit it at an angle and you flip, which almost always ends the run.",
+    ],
+    howToPlay: [
+      "Arrow keys or WASD to drive.",
+      "Space to brake; some games let you lean mid-air.",
+      "Keep the truck upright through jumps.",
+      "Reach the finish line to clear the level.",
+    ],
+    tips: [
+      "Approach ramps straight on. An angled approach almost always lands you on a side.",
+      "Lean forward (down arrow mid-air) for shallow ramps, back for tall ones. It balances the landing.",
+      "Full throttle is rarely the right choice on a technical track. Lift briefly between obstacles for control.",
+      "Do not reverse across obstacles — the truck's centre of gravity makes it flip easily in reverse.",
+    ],
+    updatedAt: "2026-12-05",
+  },
+  "drift-avenue": {
+    summary:
+      "Play Drift Avenue free online — open-city 3D drift racing. Throttle control, holding a drift through corners, and chaining long slides for high scores.",
+    overview: [
+      "Drift Avenue is a 3D car drifting game set in an open city: downtown towers, midtown alleys, long highways. The focus is sliding, not racing — points come from the length and smoothness of your drifts.",
+      "The whole game trains one skill: finding the throttle balance that keeps the car sliding without spinning. Too much throttle and the car over-rotates; too little and the drift ends.",
+    ],
+    howToPlay: [
+      "Steer with arrow keys or WASD.",
+      "Hold brake to initiate a drift, then feather the throttle through the slide.",
+      "Hold the drift through corners for combo multipliers.",
+      "Chain drifts for the highest score runs.",
+    ],
+    tips: [
+      "Chase angle, not speed. A clean 45-degree slide scores more than a fast but straight pass.",
+      "Short, light brake taps start a drift. Hard brakes stop you dead.",
+      "Counter-steer with the throttle, not the wheel. A tap of throttle straightens the car; a wheel input often spins it.",
+      "Learn one course inside out before trying new ones. Drift games reward route memory.",
+    ],
+    updatedAt: "2026-12-05",
+  },
+  "apex-drift": {
+    summary:
+      "Play Apex Drift free online — realistic 3D drift racing. Hairpin lines, chaining slides, and reading tyre grip for the highest score runs.",
+    overview: [
+      "Apex Drift is a 3D drift game with more realistic physics than most browser racers: the car has real weight transfer, and the tyres heat up through long slides. Throw the car into hairpins, chain long slides, and master the throttle to keep the slide alive.",
+      "Realistic physics means the car punishes aggressive inputs harder, but also rewards smooth ones more. A smooth driver in Apex Drift can out-score a reckless one by a wide margin.",
+    ],
+    howToPlay: [
+      "Arrow keys or WASD; brake with space to initiate drifts.",
+      "Feather the throttle through long slides.",
+      "Combo drifts across corners for bigger multipliers.",
+      "Hit a wall or straighten out, and the combo breaks.",
+    ],
+    tips: [
+      "Enter wide, apex late. Early-apex corners force you to straighten before the exit.",
+      "Lift off the throttle, do not stab the brake, to adjust mid-slide.",
+      "Short drifts linked by a half-turn of straight scoring often beat one impossibly long drift.",
+      "Hot tyres grip less. If you have been sliding for a while, the next corner is slipperier than the first — plan accordingly.",
+    ],
+    updatedAt: "2026-12-05",
+  },
+  "hover-rush": {
+    summary:
+      "Play Hover Rush free online — anti-gravity racing over a tropical archipelago. Controls, boost management, and nailing the floating-track jumps.",
+    overview: [
+      "Hover Rush is an anti-gravity racer over floating tracks: hover ships race through tropical skies, over turquoise oceans and along narrow sky ribbons. There are ten tracks and a handful of ships, with a boost pad economy similar to classic Wipeout.",
+      "Anti-grav racers live and die on boost timing — anyone can hold full throttle, but only the players who save their boost for the long straights post fast lap times.",
+    ],
+    howToPlay: [
+      "Steer with arrow keys or WASD.",
+      "Hold the brake to tighten corners.",
+      "Fire the boost on straights; collect boost pads to refill.",
+      "Finish the race in a podium position to unlock the next track.",
+    ],
+    tips: [
+      "Boost on long straights only. Short-straight boosts are mostly wasted when you have to slow for the next bend.",
+      "Clip the inside of each bend — the shorter line beats the faster line almost every time.",
+      "Hover ships drift at speed; counter-steer earlier than you think.",
+      "On the first lap of a new track, drive conservatively. Learn the corners, then push.",
+    ],
+    updatedAt: "2026-12-05",
+  },
+  "endless-space-pilot-2d": {
+    summary:
+      "Play Endless Space Pilot 2D free online — a scrolling cosmic runner. Controls, how obstacles spawn, and a focus routine that beats long runs.",
+    overview: [
+      "Endless Space Pilot is a scrolling runner in space: you fly a rocket through endless cosmic levels, dodging asteroids, meteors and debris. Each run adds to your distance score and unlocks new ship skins.",
+      "Endless games end on fatigue. Players rarely die to a new obstacle — they die when their attention drifts after a long clean stretch, which is the single thing to train against.",
+    ],
+    howToPlay: [
+      "Steer the rocket up, down, left and right with arrow keys.",
+      "Dodge obstacles as they scroll in from the right.",
+      "Collect pickups for small score boosts.",
+      "An obstacle hit ends the run.",
+    ],
+    tips: [
+      "Stay slightly left of centre. You see obstacles earlier and have more time to react.",
+      "Do not chase pickups into tight spaces. A single pickup is worth very little against ending the run.",
+      "Short runs beat long grinds. Take a break every three minutes.",
+      "If you keep dying at the same score, the issue is fatigue, not the game — rest and the plateau breaks.",
+    ],
+    updatedAt: "2026-12-05",
+  },
+  "zombie-highway-car-game": {
+    summary:
+      "Play Zombie Highway Car Game free online — a car combat racer against zombies. Weapon upgrades, ramming physics, and surviving the horde waves.",
+    overview: [
+      "Zombie Highway Car Game is a vehicular combat racer: speed down a highway, ram zombies, and shoot the ones your bumper cannot reach. The game adds weapon upgrades and car mods between runs.",
+      "The split-attention mechanic — driving and shooting at once — is what makes this harder than it looks. Players who focus on one and ignore the other usually crash into the other within a few seconds.",
+    ],
+    howToPlay: [
+      "Arrow keys or WASD to drive.",
+      "Click or space to fire weapons.",
+      "Ram weaker zombies; shoot armoured ones.",
+      "Reach the goal or survive the time limit.",
+    ],
+    tips: [
+      "Ram small zombies, shoot big ones. Firing at a horde of weak zombies wastes ammo.",
+      "Stay in the middle of the road. Edge-driving lets zombies latch onto the car from the shoulders.",
+      "Upgrade armour before weapons. A faster-firing gun does not help on a wrecked car.",
+      "Short bursts of fire, not held triggers. Weapons overheat and leave you defenceless at the wrong moment.",
+    ],
+    updatedAt: "2026-12-05",
+  },
+  "undead-shooter": {
+    summary:
+      "Play Undead Shooter free online — a zombie survival shooter. Aim, ammo, and the escape plan that keeps you alive deep into the night.",
+    overview: [
+      "Undead Shooter is a top-down zombie shooter: ammo is tight, zombies are many, and the longer you survive, the harder they come. Weapons, ammo and med-kits drop as you clear the map.",
+      "Survival shooters live on ammo discipline. Every bullet has a price, and spraying at the first zombie you see is why most runs end on the second wave.",
+    ],
+    howToPlay: [
+      "WASD or arrow keys to move; mouse to aim; click to fire.",
+      "Reload when the ammo counter drops.",
+      "Pick up weapons and med-kits from fallen zombies.",
+      "Survive as many waves as possible.",
+    ],
+    tips: [
+      "Walk backwards while firing. It opens distance and keeps your aim pointed at the horde.",
+      "Save shotgun shells for clusters, rifle rounds for single targets.",
+      "Head shots end zombies in one bullet. Chest shots cost you several.",
+      "If a wave surges, run. Fighting while cornered is how runs end.",
+    ],
+    updatedAt: "2026-12-05",
+  },
+  "helicopter-rescue-games-3d": {
+    summary:
+      "Play Helicopter Rescue Games 3D free online — fly helicopter rescue missions. Controls, hover technique, and landing clean in tight rescue zones.",
+    overview: [
+      "Helicopter Rescue Games 3D is a flight simulator with a rescue focus: pilot a helicopter to pick up survivors from mountains, oceans and burning buildings, then fly them to safety.",
+      "The whole game is about hovering — holding the helicopter steady over a small spot so the survivors can board. It is harder than it looks because the helicopter wobbles under its own torque.",
+    ],
+    howToPlay: [
+      "Pitch forward or back with W/S; roll with A/D.",
+      "Throttle up or down with Q/E.",
+      "Hover over the survivor until they board.",
+      "Fly to the drop-off zone and land.",
+    ],
+    tips: [
+      "Small, continuous corrections beat big ones. The helicopter rewards a soft touch.",
+      "Face into the wind on landings — crosswind landings are three times harder.",
+      "Approach from the side of the pickup, not from directly above. You see the ground better with a clear horizon.",
+      "Lower the throttle as you descend, not just at the ground — late throttle cuts cause hard landings.",
+    ],
+    updatedAt: "2026-12-05",
+  },
 };
 
 export function getGameGuide(slug: string): GameGuide | undefined {
